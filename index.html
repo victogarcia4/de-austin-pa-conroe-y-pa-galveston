@@ -741,7 +741,7 @@
     <!-- Editable Budget Calculator -->
     <section id="budget" aria-labelledby="budget-title">
       <h2 id="budget-title" data-i18n="budgetTitle">Interactive Family Budget</h2>
-      <p class="lead" data-i18n="budgetLead">All amounts are in USD, estimated for 6 adults. Lodging is fixed at $1,086.75; edit any line item or toggle optional activities below.</p>
+      <p class="lead" data-i18n="budgetLead">All amounts are in USD, estimated for 7 people. Lodging is fixed at $1,086.75; edit any line item or toggle optional activities below.</p>
       <div class="presets" role="group" aria-label="Budget presets">
         <button type="button" data-preset="economy" aria-pressed="false" data-i18n="presetEconomy">Relaxed / Economical</button>
         <button type="button" data-preset="recommended" aria-pressed="true" data-i18n="presetRecommended">Recommended</button>
@@ -761,9 +761,9 @@
           <div class="cost-row">
             <label for="moody">
               <span data-i18n="bMoody">Moody Gardens (ICE LAND &amp; Lights)</span>
-              <small data-i18n="bMoodySub">Estimated for 6 adults ($55/person reference).</small>
+              <small data-i18n="bMoodySub">Estimated for 7 people ($55/person reference).</small>
             </label>
-            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="moody" min="0" max="50000" step="1" value="330" inputmode="decimal"></div>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="moody" min="0" max="50000" step="1" value="385" inputmode="decimal"></div>
           </div>
           <div class="cost-row">
             <label for="dinner">
@@ -782,42 +782,42 @@
           <div class="cost-row">
             <label for="dolphins">
               <span data-i18n="bDolphins">Baywatch Dolphin Tour</span>
-              <small data-i18n="bDolphinsSub">Estimated harbor tour for 6 adults.</small>
+              <small data-i18n="bDolphinsSub">Estimated harbor tour for 7 people.</small>
             </label>
-            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="dolphins" min="0" max="50000" step="1" value="90" inputmode="decimal"></div>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="dolphins" min="0" max="50000" step="1" value="105" inputmode="decimal"></div>
           </div>
           <div class="extra">
             <div>
               <label for="include-pier"><input type="checkbox" id="include-pier"><span data-i18n="bPier">Add Pleasure Pier</span></label>
-              <small data-i18n="bPierSub">Optional passes for 6 adults (~$35 each).</small>
+              <small data-i18n="bPierSub">Optional passes for 7 people (~$35 each).</small>
             </div>
-            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="pier" min="0" max="50000" step="1" value="210" inputmode="decimal"></div>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="pier" min="0" max="50000" step="1" value="245" inputmode="decimal"></div>
           </div>
           <div class="extra">
             <div>
               <label for="include-museum"><input type="checkbox" id="include-museum"><span data-i18n="bMuseum">Add Railroad Museum</span></label>
-              <small data-i18n="bMuseumSub">6 adult tickets ($14 each) + $5 parking.</small>
+              <small data-i18n="bMuseumSub">7 tickets ($14 each) + $5 parking.</small>
             </div>
-            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="museum" min="0" max="50000" step="1" value="89" inputmode="decimal"></div>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="museum" min="0" max="50000" step="1" value="103" inputmode="decimal"></div>
           </div>
         </div>
 
         <aside class="panel totals" aria-label="Budget totals">
           <span data-i18n="bTotalGroup">Estimated Group Total</span>
-          <output id="total" class="total" aria-live="polite">$2,631.75</output>
+          <output id="total" class="total" aria-live="polite">$2,701.75</output>
           <dl>
-            <div><dt data-i18n="bPerAdult">Per Adult (÷ 6)</dt><dd><output id="per-person">$438.63</output></dd></div>
+            <div><dt data-i18n="bPerAdult">Per Person (÷ 7)</dt><dd><output id="per-person">$385.96</output></dd></div>
             <div><dt data-i18n="bLodgingShort">Lodging</dt><dd>$1,086.75</dd></div>
-            <div><dt data-i18n="bOtherShort">Activities &amp; Food</dt><dd><output id="other-total">$1,545.00</output></dd></div>
+            <div><dt data-i18n="bOtherShort">Activities &amp; Food</dt><dd><output id="other-total">$1,615.00</output></dd></div>
           </dl>
           <hr>
-          <p class="small" data-i18n="bTotalsNote">Changes save automatically in your browser. Per-adult split is rounded to the nearest cent.</p>
+          <p class="small" data-i18n="bTotalsNote">Changes save automatically in your browser. Per-person split is rounded to the nearest cent.</p>
         </aside>
       </div>
 
       <div class="table-wrap" tabindex="0" role="region" aria-label="Budget comparison table">
         <table>
-          <caption data-i18n="tableCaption">Preset Comparison (6 Adults)</caption>
+          <caption data-i18n="tableCaption">Preset Comparison (7 People)</caption>
           <thead>
             <tr>
               <th scope="col" data-i18n="thCategory">Category</th>
@@ -828,13 +828,13 @@
           </thead>
           <tbody>
             <tr><th scope="row" data-i18n="bLodgingShort">Lodging</th><td>$1,086.75</td><td>$1,086.75</td><td>$1,086.75</td></tr>
-            <tr><th scope="row" data-i18n="bMoody">Moody Gardens (ICE LAND &amp; Lights)</th><td>$150</td><td>$330</td><td>$330</td></tr>
+            <tr><th scope="row" data-i18n="bMoody">Moody Gardens (ICE LAND &amp; Lights)</th><td>$175</td><td>$385</td><td>$385</td></tr>
             <tr><th scope="row" data-i18n="bDinner">Hearsay on the Strand NYE Dinner</th><td>$525</td><td>$525</td><td>$525</td></tr>
             <tr><th scope="row" data-i18n="bMeals">Other Meals &amp; Groceries</th><td>$450</td><td>$600</td><td>$700</td></tr>
-            <tr><th scope="row" data-i18n="bDolphins">Baywatch Dolphin Tour</th><td>$0</td><td>$90</td><td>$90</td></tr>
-            <tr><th scope="row" data-i18n="thOptional">Pleasure Pier + Railroad Museum</th><td>$0</td><td>$0</td><td>$299</td></tr>
-            <tr><th scope="row" data-i18n="thTotal">Total</th><td><strong>$2,211.75</strong></td><td><strong>$2,631.75</strong></td><td><strong>$3,030.75</strong></td></tr>
-            <tr><th scope="row" data-i18n="bPerAdult">Per Adult (÷ 6)</th><td>$368.63</td><td>$438.63</td><td>$505.13</td></tr>
+            <tr><th scope="row" data-i18n="bDolphins">Baywatch Dolphin Tour</th><td>$0</td><td>$105</td><td>$105</td></tr>
+            <tr><th scope="row" data-i18n="thOptional">Pleasure Pier + Railroad Museum</th><td>$0</td><td>$0</td><td>$348</td></tr>
+            <tr><th scope="row" data-i18n="thTotal">Total</th><td><strong>$2,236.75</strong></td><td><strong>$2,701.75</strong></td><td><strong>$3,149.75</strong></td></tr>
+            <tr><th scope="row" data-i18n="bPerAdult">Per Person (÷ 7)</th><td>$319.54</td><td>$385.96</td><td>$449.96</td></tr>
           </tbody>
         </table>
       </div>
@@ -914,7 +914,7 @@
 
       const STORAGE_KEY = 'austin-conroe-galveston-2027-v2';
       const LODGING_FIXED = 1086.75;
-      const ADULTS = 6;
+      const PEOPLE = 7;
 
       // =========================================================================
       // 10 Galveston Places Data (Bilingual + Photos + Exact Addresses & Ratings)
@@ -1129,30 +1129,30 @@
           btnExpandAll: 'Expand All Days',
           btnCollapseAll: 'Collapse All Days',
           budgetTitle: 'Interactive Family Budget',
-          budgetLead: 'All amounts are in USD, estimated for 6 adults. Lodging is fixed at $1,086.75; edit any line item or toggle optional activities below.',
+          budgetLead: 'All amounts are in USD, estimated for 7 people. Lodging is fixed at $1,086.75; edit any line item or toggle optional activities below.',
           presetEconomy: 'Relaxed / Economical',
           presetRecommended: 'Recommended',
           presetFull: 'Full Experience',
           bLodging: 'Lodging (Galvestonian 1002)',
           bLodgingSub: '3 nights, taxes included. Fixed base cost.',
           bMoody: 'Moody Gardens (ICE LAND & Lights)',
-          bMoodySub: 'Estimated for 6 adults ($55/person reference).',
+          bMoodySub: 'Estimated for 7 people ($55/person reference).',
           bDinner: 'Hearsay on the Strand NYE Dinner',
           bDinnerSub: 'Reserved for 7 (Dec 31, 10:00 PM): 7 × $75, paid at the restaurant.',
           bMeals: 'Other Meals & Groceries',
           bMealsSub: "Fisherman's Wharf, breakfasts, snacks, and condo groceries.",
           bDolphins: 'Baywatch Dolphin Tour',
-          bDolphinsSub: 'Estimated harbor tour for 6 adults.',
+          bDolphinsSub: 'Estimated harbor tour for 7 people.',
           bPier: 'Add Pleasure Pier',
-          bPierSub: 'Optional passes for 6 adults (~$35 each).',
+          bPierSub: 'Optional passes for 7 people (~$35 each).',
           bMuseum: 'Add Railroad Museum',
-          bMuseumSub: '6 adult tickets ($14 each) + $5 parking.',
+          bMuseumSub: '7 tickets ($14 each) + $5 parking.',
           bTotalGroup: 'Estimated Group Total',
-          bPerAdult: 'Per Adult (÷ 6)',
+          bPerAdult: 'Per Person (÷ 7)',
           bLodgingShort: 'Lodging',
           bOtherShort: 'Activities & Food',
-          bTotalsNote: 'Changes save automatically in your browser. Per-adult split is rounded to the nearest cent.',
-          tableCaption: 'Preset Comparison (6 Adults)',
+          bTotalsNote: 'Changes save automatically in your browser. Per-person split is rounded to the nearest cent.',
+          tableCaption: 'Preset Comparison (7 People)',
           thCategory: 'Category',
           thOptional: 'Pleasure Pier + Railroad Museum',
           thTotal: 'Total',
@@ -1249,30 +1249,30 @@
           btnExpandAll: 'Abrir Todos los Días',
           btnCollapseAll: 'Cerrar Todos los Días',
           budgetTitle: 'Presupuesto Familiar Editable',
-          budgetLead: 'Todos los importes están en dólares (USD), estimados para 6 adultos. El hospedaje es fijo ($1,086.75); edita cualquier monto o activa actividades opcionales.',
+          budgetLead: 'Todos los importes están en dólares (USD), estimados para 7 personas. El hospedaje es fijo ($1,086.75); edita cualquier monto o activa actividades opcionales.',
           presetEconomy: 'Económico / Relajado',
           presetRecommended: 'Recomendado',
           presetFull: 'Experiencia Completa',
           bLodging: 'Hospedaje (Galvestonian 1002)',
           bLodgingSub: '3 noches, impuestos incluidos. Costo base fijo.',
           bMoody: 'Moody Gardens (ICE LAND y Luces)',
-          bMoodySub: 'Estimado para 6 adultos ($55/persona referencia).',
+          bMoodySub: 'Estimado para 7 personas ($55/persona referencia).',
           bDinner: 'Cena de Año Nuevo en Hearsay on the Strand',
           bDinnerSub: 'Reservada para 7 (31 dic, 10:00 PM): 7 × $75, a pagar en el restaurante.',
           bMeals: 'Otras Comidas y Supermercado',
           bMealsSub: "Fisherman's Wharf, desayunos, botanas y súper del condominio.",
           bDolphins: 'Tour de Delfines Baywatch',
-          bDolphinsSub: 'Estimado del paseo en bote para 6 adultos.',
+          bDolphinsSub: 'Estimado del paseo en bote para 7 personas.',
           bPier: 'Añadir Pleasure Pier',
-          bPierSub: 'Pases opcionales para 6 adultos (~$35 c/u).',
+          bPierSub: 'Pases opcionales para 7 personas (~$35 c/u).',
           bMuseum: 'Añadir Museo del Ferrocarril',
-          bMuseumSub: '6 boletos de adulto ($14 c/u) + $5 estacionamiento.',
+          bMuseumSub: '7 boletos ($14 c/u) + $5 estacionamiento.',
           bTotalGroup: 'Total Estimado del Grupo',
-          bPerAdult: 'Por Adulto (÷ 6)',
+          bPerAdult: 'Por Persona (÷ 7)',
           bLodgingShort: 'Hospedaje',
           bOtherShort: 'Actividades y Comidas',
-          bTotalsNote: 'Los cambios se guardan automáticamente en tu navegador. El reparto por adulto se redondea al centavo.',
-          tableCaption: 'Comparación de Escenarios (6 Adultos)',
+          bTotalsNote: 'Los cambios se guardan automáticamente en tu navegador. El reparto por persona se redondea al centavo.',
+          tableCaption: 'Comparación de Escenarios (7 Personas)',
           thCategory: 'Categoría',
           thOptional: 'Pleasure Pier + Museo del Ferrocarril',
           thTotal: 'Total',
@@ -1424,7 +1424,7 @@
         { id: 'ryson', t: { en: 'Galvestonian 1002 reservation — CONFIRMED', es: 'Reserva Galvestonian 1002 — CONFIRMADA' }, d: { en: 'Confirmed: 1401 East Beach Drive. Check-in Dec 30, 4:00 PM at the front desk (no door codes); checkout Jan 2, 11:00 AM. Total lodging $1,086.75.', es: 'Confirmada: 1401 East Beach Drive. Check-in 30 dic, 4:00 PM en el front desk (sin códigos de puerta); checkout 2 ene, 11:00 AM. Hospedaje total $1,086.75.' } },
         { id: 'nye-dinner', t: { en: 'Hearsay on the Strand NYE dinner — CONFIRMED', es: 'Cena de Año Nuevo en Hearsay on the Strand — CONFIRMADA' }, d: { en: 'Dec 31, 10:00 PM, table for 7, OpenTable confirmation 147774, $525 paid at the restaurant. Watching every 30 min for a 9:00/9:30 PM opening; will alert before moving it. Midnight: The Strand walk + Hotel Lucine countdown.', es: '31 dic, 10:00 PM, mesa para 7, confirmación OpenTable 147774, $525 a pagar en el restaurante. Vigilancia cada 30 min por mesa 9:00/9:30 PM; se avisa antes de moverla. Medianoche: paseo por The Strand + cuenta regresiva en Hotel Lucine.' } },
         { id: 'moody', t: { en: 'Buy Moody Gardens tickets', es: 'Comprar entradas de Moody Gardens' }, d: { en: 'Select Dec 30 Evening Pass for ICE LAND and Festival of Lights.', es: 'Elegir pase del 30 dic para ICE LAND y Festival of Lights.' } },
-        { id: 'dolphins', t: { en: 'Confirm Baywatch Dolphin Tours', es: 'Confirmar tour de delfines Baywatch' }, d: { en: 'Verify Jan 1 schedule, pricing for 6 adults, and weather policy.', es: 'Verificar horario del 1 de enero, tarifa para 6 y política por clima.' } },
+        { id: 'dolphins', t: { en: 'Confirm Baywatch Dolphin Tours', es: 'Confirmar tour de delfines Baywatch' }, d: { en: 'Verify Jan 1 schedule, pricing for 7 people, and weather policy.', es: 'Verificar horario del 1 de enero, tarifa para 7 y política por clima.' } },
         { id: 'beds', t: { en: 'Agree on bed assignments', es: 'Acordar reparto de camas' }, d: { en: '1 king bed, 2 twin beds, and 1 sleeper sofa.', es: '1 cama king, 2 individuales y 1 sofá cama.' } },
         { id: 'winterpack', t: { en: 'Pack winter coats & gloves for ICE LAND', es: 'Empacar abrigos y guantes para ICE LAND' }, d: { en: 'Closed-toe shoes, warm jackets, plus swimsuits for the heated pool/hot tub.', es: 'Zapatos cerrados, chamarras, guantes y traje de baño para piscina/jacuzzi.' } },
         { id: 'grapes', t: { en: 'Groceries, 12 grapes & condo extras', es: 'Súper, 12 uvas y extras para el condo' }, d: { en: 'Assign who brings snacks, drinks and breakfast items, the 12 grapes for midnight at Hotel Lucine, and extras beyond the 24-hour starter supply: toilet paper, paper towels, soap, bags, toiletries, coffee/filters and beach towels (pool towels are free in the condo).', es: 'Repartir desayunos, bebidas y botanas, las 12 uvas para la medianoche en Hotel Lucine y los extras más allá del suministro de 24 horas: papel higiénico, papel toalla, jabón, bolsas, toiletries, café/filtros y toallas de playa (las de piscina son gratis en el condo).' } },
@@ -1432,9 +1432,17 @@
       ];
 
       const PRESETS = {
-        economy: { moody: 150, dinner: 525, meals: 450, dolphins: 0, pier: 210, museum: 89, includePier: false, includeMuseum: false },
-        recommended: { moody: 330, dinner: 525, meals: 600, dolphins: 90, pier: 210, museum: 89, includePier: false, includeMuseum: false },
-        full: { moody: 330, dinner: 525, meals: 700, dolphins: 90, pier: 210, museum: 89, includePier: true, includeMuseum: true }
+        economy: { moody: 175, dinner: 525, meals: 450, dolphins: 0, pier: 245, museum: 103, includePier: false, includeMuseum: false },
+        recommended: { moody: 385, dinner: 525, meals: 600, dolphins: 105, pier: 245, museum: 103, includePier: false, includeMuseum: false },
+        full: { moody: 385, dinner: 525, meals: 700, dolphins: 105, pier: 245, museum: 103, includePier: true, includeMuseum: true }
+      };
+
+      // Old 6-person default amounts -> 7-person amounts, applied once to saved budgets
+      const SIX_TO_SEVEN = {
+        moody: { 150: 175, 330: 385 },
+        dolphins: { 90: 105 },
+        pier: { 210: 245 },
+        museum: { 89: 103 }
       };
 
       // =========================================================================
@@ -1444,6 +1452,7 @@
         lang: 'en', // English by default
         preset: 'recommended',
         budget: { ...PRESETS.recommended },
+        budgetPeople: PEOPLE,
         tasks: { ryson: true, 'nye-dinner': true },
         notes: '',
         selectedPlace: 0
@@ -1460,6 +1469,11 @@
             if (state.tasks.ryson === undefined) state.tasks.ryson = true;
             if (state.tasks['nye-dinner'] === undefined) state.tasks['nye-dinner'] = true;
             if (state.budget.dinner === 700 || state.budget.dinner === 220) state.budget.dinner = 525;
+            if (saved.budgetPeople !== PEOPLE) {
+              Object.entries(SIX_TO_SEVEN).forEach(([key, map]) => {
+                state.budget[key] = map[state.budget[key]] ?? state.budget[key];
+              });
+            }
             if (typeof saved.notes === 'string') state.notes = saved.notes;
             if (typeof saved.selectedPlace === 'number' && PLACES[saved.selectedPlace]) {
               state.selectedPlace = saved.selectedPlace;
@@ -1726,7 +1740,7 @@
         const total = LODGING_FIXED + other;
         document.getElementById('total').textContent = fmt(total);
         document.getElementById('other-total').textContent = fmt(other);
-        document.getElementById('per-person').textContent = fmt(total / ADULTS);
+        document.getElementById('per-person').textContent = fmt(total / PEOPLE);
 
         document.querySelectorAll('[data-preset]').forEach(btn => {
           btn.setAttribute('aria-pressed', String(btn.dataset.preset === state.preset));
