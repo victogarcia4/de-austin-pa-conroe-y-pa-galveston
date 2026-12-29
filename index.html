@@ -1,0 +1,1852 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="color-scheme" content="light dark">
+  <meta name="description" content="de Austin pa Conroe, y de ahi pa Galveston... — New Year 2027 family travel guide for 6 adults at Galvestonian 1002 (Dec 30, 2026 – Jan 2, 2027).">
+  <title>de Austin pa Conroe, y de ahi pa Galveston...</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    /* ==========================================================================
+       Coastal-Teal Design System (Light & Dark Mode + Print Stylesheet)
+       ========================================================================== */
+    :root {
+      color-scheme: light dark;
+      --bg: #f4f7f8;
+      --paper: #fdfefe;
+      --text: #182f3b;
+      --muted: #465e69;
+      --accent: #176b70;
+      --accent-hover: #115357;
+      --tint: #e7f2f2;
+      --line: #cad9de;
+      --focus: #064f59;
+      --shadow: 0 12px 35px rgba(31, 78, 91, .07);
+      --radius-panel: 18px;
+      --radius-control: 8px;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #12242d;
+        --paper: #192f3a;
+        --text: #e7f0f2;
+        --muted: #b8cbd2;
+        --accent: #88c9c9;
+        --accent-hover: #a5dada;
+        --tint: #223f49;
+        --line: #3b5863;
+        --focus: #b5e8e5;
+        --shadow: 0 12px 35px rgba(0, 0, 0, .25);
+      }
+      .button, button.action { color: #12242d !important; }
+      .button.secondary, button.secondary { color: var(--accent) !important; }
+      .lang-toggle button[aria-pressed="true"] { color: #12242d; }
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-padding-top: 90px; scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 16px/1.6 "Inter", "Segoe UI", Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 4px; }
+    a:hover { text-decoration-thickness: 2px; }
+    button, input, textarea { font: inherit; }
+    button, a, input, textarea, summary { -webkit-tap-highlight-color: transparent; }
+    button { cursor: pointer; }
+    button:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible, summary:focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 3px;
+    }
+
+    .wrap { max-width: 1180px; margin: auto; padding-inline: 24px; }
+    .skip {
+      position: absolute; left: 16px; top: -100px; z-index: 40;
+      padding: 12px 16px; background: var(--paper); border: 1px solid var(--line); border-radius: 8px;
+    }
+    .skip:focus { top: 10px; }
+
+    /* Sticky Header & Segmented Language Toggle */
+    header {
+      position: sticky; top: 0; z-index: 20;
+      background: color-mix(in srgb, var(--paper) 94%, transparent);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      min-height: 74px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      flex-wrap: wrap;
+      padding-block: 10px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.02rem;
+      letter-spacing: -0.02em;
+      text-decoration: none;
+      color: var(--text);
+      max-width: 340px;
+      line-height: 1.25;
+    }
+    .brand span { color: var(--accent); }
+    .header-right {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; align-items: center; }
+    nav a {
+      font-size: .9rem;
+      font-weight: 600;
+      text-decoration: none;
+      color: var(--text);
+      padding: 4px 2px;
+      transition: color .15s ease;
+    }
+    nav a:hover { color: var(--accent); }
+
+    .lang-toggle {
+      display: inline-flex;
+      background: var(--tint);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 3px;
+      gap: 2px;
+    }
+    .lang-toggle button {
+      border: 0;
+      background: transparent;
+      color: var(--muted);
+      font-size: .82rem;
+      font-weight: 700;
+      padding: 6px 12px;
+      border-radius: 999px;
+      min-height: 32px;
+      transition: background .15s ease, color .15s ease;
+    }
+    .lang-toggle button[aria-pressed="true"] {
+      background: var(--accent);
+      color: #fdfefe;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: grid;
+      grid-template-columns: 1.05fr .95fr;
+      gap: 38px;
+      align-items: center;
+      padding-block: 42px 34px;
+    }
+    .eyebrow {
+      display: inline-block;
+      font-size: .8rem;
+      font-weight: 700;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: var(--tint);
+      padding: 5px 12px;
+      border-radius: 999px;
+    }
+    .hero h1 {
+      font-size: clamp(2rem, 3.8vw, 3.1rem);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+      margin: 16px 0 18px;
+    }
+    .hero p {
+      margin: 0 0 24px;
+      max-width: 46ch;
+      color: var(--muted);
+      font-size: 1.05rem;
+    }
+    .hero figure { margin: 0; }
+    .hero img {
+      width: 100%;
+      height: 370px;
+      object-fit: cover;
+      border-radius: var(--radius-panel);
+      display: block;
+      box-shadow: var(--shadow);
+      background: var(--tint);
+    }
+    .hero figcaption { font-size: .8rem; color: var(--muted); margin-top: 9px; }
+
+    /* Buttons */
+    .button, button.action {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #fdfefe;
+      border-radius: var(--radius-control);
+      padding: 9px 18px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: .94rem;
+      white-space: nowrap;
+      transition: transform .12s ease, opacity .15s ease;
+    }
+    .button:hover, button.action:hover { opacity: .92; }
+    .button.secondary, button.secondary {
+      background: transparent;
+      color: var(--accent);
+    }
+    .button.sm, button.sm {
+      min-height: 36px;
+      padding: 6px 12px;
+      font-size: .82rem;
+    }
+    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+
+    /* Trip Facts & Pending Callout */
+    .trip-facts {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1.1fr 1fr;
+      gap: 20px;
+      padding: 22px 0;
+      border-block: 1px solid var(--line);
+      margin-bottom: 28px;
+    }
+    .trip-facts span { display: block; color: var(--muted); font-size: .83rem; }
+    .trip-facts strong { display: block; font-size: 1rem; margin-top: 2px; }
+
+    .pending {
+      background: var(--tint);
+      border-left: 4px solid var(--accent);
+      border-radius: 0 14px 14px 0;
+      padding: 18px 22px;
+      margin-bottom: 40px;
+    }
+    .pending strong { display: block; font-size: 1rem; }
+    .pending p { margin: 6px 0 0; font-size: .94rem; }
+    .pending a { font-weight: 700; }
+
+    /* Sections & Panels */
+    section { padding-block: 22px 42px; scroll-margin-top: 86px; }
+    h2 {
+      font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -.025em;
+      margin: 0 0 12px;
+    }
+    h3 { font-size: 1.25rem; line-height: 1.35; margin: 0 0 12px; }
+    .lead { color: var(--muted); margin: 0 0 24px; max-width: 76ch; }
+    .panel {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-panel);
+      box-shadow: var(--shadow);
+      padding: 26px;
+    }
+    .small { font-size: .85rem; color: var(--muted); }
+    .links { display: flex; gap: 12px 22px; flex-wrap: wrap; margin-top: 16px; }
+    .links a { font-weight: 600; font-size: .9rem; }
+
+    /* Stay Section */
+    .stay { display: grid; grid-template-columns: 1.05fr .95fr; gap: 28px; align-items: start; }
+    .price { font-size: 2.25rem; font-weight: 800; letter-spacing: -.04em; line-height: 1.15; color: var(--accent); }
+    .price small { font-size: .92rem; font-weight: 500; letter-spacing: 0; color: var(--muted); }
+    .stat-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin: 22px 0; }
+    .stat-grid dt { font-size: .82rem; color: var(--muted); }
+    .stat-grid dd { font-weight: 700; margin: 2px 0 0; }
+    .stay p { margin: 12px 0; }
+
+    .stay-gallery {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+    }
+    .stay-gallery figure { margin: 0; }
+    .stay-gallery figure:first-child { grid-column: 1 / -1; }
+    .stay-gallery img {
+      display: block;
+      width: 100%;
+      height: 175px;
+      object-fit: cover;
+      border-radius: 14px;
+      background: var(--tint);
+      border: 1px solid var(--line);
+    }
+    .stay-gallery figure:first-child img { height: 225px; }
+    .stay-gallery figcaption { font-size: .78rem; color: var(--muted); margin-top: 6px; }
+
+    /* Galveston Places & Photo Gallery Grid */
+    .places-gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+    .place-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-panel);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      display: flex;
+      flex-direction: column;
+      transition: transform .18s ease, border-color .18s ease;
+    }
+    .place-card:hover { transform: translateY(-2px); border-color: var(--accent); }
+    .place-card-media {
+      position: relative;
+      height: 185px;
+      background: var(--tint);
+      overflow: hidden;
+    }
+    .place-card-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+    .rating-badge {
+      position: absolute;
+      top: 12px;
+      right: 12px;
+      background: rgba(18, 36, 45, 0.86);
+      color: #fdfefe;
+      font-size: .78rem;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      backdrop-filter: blur(4px);
+    }
+    .place-card-body {
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+    .place-card-body h3 { font-size: 1.08rem; margin: 0 0 6px; }
+    .place-card-addr { font-size: .8rem; color: var(--accent); font-weight: 600; margin: 0 0 8px; }
+    .place-card-desc { font-size: .88rem; color: var(--muted); margin: 0 0 16px; flex: 1; }
+    .place-card-actions { display: flex; gap: 8px; flex-wrap: wrap; }
+
+    /* Itinerary Accordion */
+    .section-tools { display: flex; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+    .day-list { border-radius: var(--radius-panel); overflow: hidden; border: 1px solid var(--line); box-shadow: var(--shadow); }
+    .day { border-top: 1px solid var(--line); background: var(--paper); }
+    .day:first-child { border-top: 0; }
+    .day summary {
+      list-style: none;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 22px 24px;
+      cursor: pointer;
+    }
+    .day summary::-webkit-details-marker { display: none; }
+    .day summary time { display: block; font-size: .84rem; color: var(--accent); font-weight: 700; }
+    .day summary strong { display: block; font-size: 1.25rem; margin-top: 3px; line-height: 1.3; }
+    .toggle { font-size: 1.6rem; color: var(--accent); transition: transform .2s ease; }
+    details[open] .toggle { transform: rotate(45deg); }
+    .day-body { padding: 0 24px 26px; }
+    .timeline { list-style: none; padding: 0; margin: 0; }
+    .timeline li { display: grid; grid-template-columns: 112px 1fr; gap: 18px; padding: 10px 0; border-bottom: 1px dashed color-mix(in srgb, var(--line) 55%, transparent); }
+    .timeline li:last-child { border-bottom: 0; }
+    .timeline time { font-size: .88rem; color: var(--accent); font-weight: 700; }
+    .timeline strong { font-weight: 650; }
+    .timeline p { margin: 3px 0 0; color: var(--muted); font-size: .92rem; max-width: 78ch; }
+    .note {
+      font-size: .87rem;
+      background: var(--tint);
+      padding: 15px 18px;
+      border-radius: 10px;
+      margin: 18px 0 0;
+      color: var(--text);
+    }
+
+    /* Budget Calculator */
+    .presets { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 14px; }
+    .presets button {
+      border: 1px solid var(--line);
+      background: var(--paper);
+      color: var(--text);
+      min-height: 44px;
+      border-radius: var(--radius-control);
+      padding: 9px 15px;
+      font-weight: 600;
+    }
+    .presets button[aria-pressed="true"] {
+      border-color: var(--accent);
+      background: var(--tint);
+      color: var(--accent);
+    }
+    .budget-grid { display: grid; grid-template-columns: 1.4fr .8fr; gap: 24px; align-items: start; }
+    .cost-row {
+      display: grid;
+      grid-template-columns: 1fr 145px;
+      gap: 16px;
+      align-items: center;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .cost-row label, .cost-row .fixed-label { font-weight: 600; }
+    .cost-row small { display: block; font-size: .78rem; color: var(--muted); font-weight: 400; line-height: 1.45; margin-top: 2px; }
+    .money-input { display: flex; align-items: center; gap: 6px; }
+    .money-input input {
+      width: 100%;
+      min-width: 0;
+      background: var(--bg);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-control);
+      padding: 9px 10px;
+      text-align: right;
+      font-weight: 600;
+    }
+    .cost-row output { text-align: right; font-weight: 700; }
+    .extra {
+      display: grid;
+      grid-template-columns: 1fr 145px;
+      gap: 16px;
+      align-items: center;
+      margin-top: 14px;
+    }
+    .extra label { display: flex; align-items: center; gap: 9px; font-size: .95rem; font-weight: 600; cursor: pointer; }
+    .extra small { display: block; color: var(--muted); font-size: .78rem; margin-top: 2px; }
+    .extra input[type="checkbox"], .check-item input {
+      width: 20px; height: 20px; flex-shrink: 0; accent-color: var(--accent); cursor: pointer;
+    }
+    .totals { background: var(--tint); position: sticky; top: 96px; }
+    .totals .total {
+      font-size: 2.55rem;
+      line-height: 1.15;
+      font-weight: 800;
+      letter-spacing: -.04em;
+      display: block;
+      margin: 8px 0 18px;
+      color: var(--accent);
+    }
+    .totals dl { margin: 0; }
+    .totals dl > div { display: flex; justify-content: space-between; gap: 18px; margin: 12px 0; }
+    .totals dt { color: var(--muted); }
+    .totals dd { margin: 0; font-weight: 700; }
+    .totals hr { border: 0; border-top: 1px solid var(--line); margin: 18px 0; }
+
+    .table-wrap { overflow-x: auto; margin-top: 24px; border-radius: 14px; border: 1px solid var(--line); }
+    table { border-collapse: collapse; width: 100%; min-width: 520px; background: var(--paper); font-size: .9rem; }
+    caption { text-align: left; font-weight: 700; padding: 14px 16px; background: var(--paper); border-bottom: 1px solid var(--line); }
+    td, th { text-align: right; padding: 12px 16px; border-bottom: 1px solid var(--line); }
+    td:first-child, th:first-child { text-align: left; }
+    thead { background: var(--tint); }
+
+    /* Interactive Map Switcher */
+    .map-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 24px; align-items: start; }
+    .places { list-style: none; padding: 0; margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+    .places li {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: var(--paper);
+      overflow: hidden;
+      min-width: 0;
+    }
+    .place-button {
+      width: 100%;
+      text-align: left;
+      border: 0;
+      background: transparent;
+      color: var(--text);
+      padding: 12px;
+      min-height: 92px;
+      transition: background .15s ease;
+    }
+    .place-button strong { display: block; line-height: 1.3; font-size: .92rem; }
+    .place-button span { display: block; font-size: .78rem; color: var(--muted); margin-top: 5px; }
+    .place-button[aria-pressed="true"] {
+      background: var(--tint);
+      box-shadow: inset 0 0 0 2px var(--accent);
+    }
+    .map-view-card {
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-panel);
+      padding: 20px;
+      box-shadow: var(--shadow);
+    }
+    .map-photo-preview {
+      display: grid;
+      grid-template-columns: 180px 1fr;
+      gap: 16px;
+      align-items: center;
+      margin-bottom: 16px;
+      background: var(--tint);
+      padding: 12px;
+      border-radius: 14px;
+    }
+    .map-photo-preview img {
+      width: 100%;
+      height: 115px;
+      object-fit: cover;
+      border-radius: 10px;
+      display: block;
+      background: var(--paper);
+    }
+    .map-photo-preview h3 { margin: 0 0 4px; font-size: 1.15rem; }
+    .map-photo-preview p { margin: 0 0 6px; font-size: .85rem; color: var(--muted); }
+    .routes { margin-top: 38px; }
+    .routes .presets { margin-top: 0; }
+    .route-legs { list-style: none; padding: 0; margin: 0; display: grid; gap: 10px; }
+    .route-legs .place-button { border: 1px solid var(--line); border-radius: 12px; min-height: 0; }
+    .route-actions { margin-bottom: 16px; }
+    .route-actions h4 { margin: 0 0 10px; font-size: 1.05rem; line-height: 1.4; }
+    .day-route { margin-top: 18px; }
+    .day-route > strong { display: block; }
+    .day-route ol { margin: 8px 0 12px; padding-left: 22px; font-size: .92rem; }
+    .day-route li { margin: 4px 0; }
+    .day-route time { color: var(--muted); }
+
+    .map-view-card iframe {
+      width: 100%;
+      height: 360px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: var(--tint);
+    }
+
+    /* Checklist & Family Notes */
+    .check-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; margin-bottom: 18px; flex-wrap: wrap; }
+    .check-head p { font-weight: 700; color: var(--accent); margin: 0; }
+    .checklist { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 14px;
+      background: var(--paper);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 16px;
+      cursor: pointer;
+      transition: background .15s ease;
+    }
+    .check-item input { margin-top: 3px; }
+    .check-item strong { display: block; font-size: .95rem; }
+    .check-item span span { display: block; font-size: .83rem; color: var(--muted); margin-top: 4px; }
+    .check-item:has(input:checked) { background: var(--tint); }
+    .check-item:has(input:checked) strong { text-decoration: line-through; opacity: .8; }
+
+    .notes-label { display: block; font-weight: 700; margin: 24px 0 8px; }
+    textarea {
+      width: 100%;
+      min-height: 110px;
+      resize: vertical;
+      background: var(--paper);
+      color: var(--text);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 15px;
+    }
+    .save-state { font-size: .82rem; color: var(--muted); margin-top: 10px; }
+    .footer-tools { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 22px; }
+
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 28px 0 44px;
+      font-size: .83rem;
+      color: var(--muted);
+    }
+    footer p { margin: 8px 0; }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 960px) {
+      .places-gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .stay, .budget-grid, .map-grid { grid-template-columns: 1fr; }
+      .totals { position: static; }
+      .trip-facts { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 680px) {
+      .wrap { padding-inline: 16px; }
+      header { position: static; }
+      .hero { grid-template-columns: 1fr; padding-block: 26px; gap: 24px; }
+      .hero img { height: 240px; }
+      .places-gallery-grid { grid-template-columns: 1fr; }
+      .stay-gallery { grid-template-columns: 1fr; }
+      .stay-gallery figure:first-child img, .stay-gallery img { height: 210px; }
+      .checklist { grid-template-columns: 1fr; }
+      .map-photo-preview { grid-template-columns: 1fr; }
+      .map-photo-preview img { height: 170px; }
+      .timeline li { grid-template-columns: 86px 1fr; gap: 10px; }
+      .cost-row, .extra { grid-template-columns: 1fr 118px; gap: 10px; }
+    }
+
+    /* Print Stylesheet */
+    @media print {
+      * { box-shadow: none !important; }
+      body { font-size: 10pt; background: #fff; color: #182f3b; }
+      header, .skip, .hero .actions, .section-tools, .presets, .footer-tools,
+      .map-view-card iframe, .routes, .places, .save-state, .toggle, .place-card-actions { display: none !important; }
+      .wrap { max-width: none; padding: 0; }
+      .hero { grid-template-columns: 1fr 1fr; padding-top: 0; }
+      .hero img { height: 160px; }
+      .places-gallery-grid { grid-template-columns: repeat(3, 1fr); gap: 10px; }
+      .place-card-media { height: 100px; }
+      .stay { grid-template-columns: 1.1fr .9fr; }
+      .budget-grid { grid-template-columns: 1.3fr 1fr; }
+      .totals { position: static; }
+      .checklist { grid-template-columns: 1fr 1fr; }
+      .check-item, .place-card, .timeline li { break-inside: avoid; }
+      h2, h3, summary { break-after: avoid; }
+      input[type="number"] { border: none; background: transparent; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#content" data-i18n="skip">Skip to content</a>
+
+  <!-- Sticky Header -->
+  <header>
+    <div class="wrap header-inner">
+      <a class="brand" href="#top">de Austin pa Conroe, <span>y de ahi pa Galveston...</span></a>
+      <div class="header-right">
+        <nav aria-label="Main navigation">
+          <a href="#stay" data-i18n="navStay">Stay</a>
+          <a href="#gallery" data-i18n="navGallery">Galveston Photos</a>
+          <a href="#itinerary" data-i18n="navItinerary">Itinerary</a>
+          <a href="#budget" data-i18n="navBudget">Budget</a>
+          <a href="#maps" data-i18n="navMaps">Maps</a>
+          <a href="#checklist" data-i18n="navChecklist">Checklist</a>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Language switcher">
+          <button type="button" id="lang-en" aria-pressed="true">EN</button>
+          <button type="button" id="lang-es" aria-pressed="false">ES</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="content" class="wrap">
+    <!-- Hero Section -->
+    <div id="top" class="hero">
+      <div>
+        <span class="eyebrow" data-i18n="heroEyebrow">New Year 2027 • Family Road Trip</span>
+        <h1>de Austin pa Conroe, y de ahi pa Galveston...</h1>
+        <p data-i18n="heroLead">Four coastal days in Galveston, six adults plus Victoria (17), and one oceanfront home base: Galvestonian 1002.</p>
+        <div class="actions">
+          <a class="button" href="#itinerary" data-i18n="heroBtnItinerary">View Itinerary</a>
+          <a class="button secondary" href="#gallery" data-i18n="heroBtnGallery">Explore Galveston Photos</a>
+          <a class="button secondary" href="#budget" data-i18n="heroBtnBudget">Adjust Budget</a>
+        </div>
+      </div>
+      <figure>
+        <img
+          src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1200&q=80"
+          alt="Gulf of Mexico oceanfront beach view at Galveston"
+          onerror="this.onerror=null;this.src='https://placehold.co/1200x750/176b70/fdfefe?text=Galveston+Oceanfront+View';"
+        >
+        <figcaption data-i18n="heroCaption">Gulf Coast beachfront setting for our New Year 2027 family getaway at The Galvestonian.</figcaption>
+      </figure>
+    </div>
+
+    <!-- Trip Facts Bar -->
+    <div class="trip-facts" aria-label="Trip summary">
+      <div><span data-i18n="factDatesLabel">Dates</span><strong data-i18n="factDatesVal">Dec 30, 2026 – Jan 2, 2027</strong></div>
+      <div><span data-i18n="factGroupLabel">Group</span><strong data-i18n="factGroupVal">6 adults + Victoria (17) / 3 nights</strong></div>
+      <div><span data-i18n="factCheckLabel">Check-in / Check-out</span><strong data-i18n="factCheckVal">4:00 pm / 11:00 am</strong></div>
+      <div><span data-i18n="factCostLabel">Total Lodging</span><strong data-i18n="factCostVal">$1,086.75 taxes included</strong></div>
+    </div>
+
+    <!-- Confirmed Reservation Callout -->
+    <aside class="pending" aria-label="Reservation status">
+      <strong data-i18n="pendingTitle">Reservation confirmed: Galvestonian 1002, 1401 East Beach Drive, Galveston.</strong>
+      <p>
+        <span data-i18n="pendingBody">Check-in Dec 30 at 4:00 PM, checkout Jan 2 at 11:00 AM. Front-desk check-in, no door codes. Parking is first-come, max 2 vehicles, $20/vehicle/day + tax. Group: 6 adults + Victoria (17); Victoria does not sleep in the apartment, so the 6 overnight-guest limit is fine. Bring extras: only a 24-hour starter supply of paper goods, soap and bags is provided — bring toiletries, coffee/filters and beach towels. Pool towels are free in the condo.</span>
+        <a href="https://galvestontxbeachrental.com/property/f58d1713-1659-402f-8555-e87d470a1c59" target="_blank" rel="noopener noreferrer" data-i18n="pendingLink">Ryson Direct Listing</a>
+      </p>
+    </aside>
+
+    <!-- Stay Section -->
+    <section id="stay" aria-labelledby="stay-title">
+      <h2 id="stay-title" data-i18n="stayTitle">Our Base: Galvestonian 1002</h2>
+      <p class="lead" data-i18n="stayLead">Beachfront Getaway managed by Ryson Vacation Rentals. Direct East Beach access, full kitchen, oceanfront balcony, and resort pool & hot tub.</p>
+      <div class="stay">
+        <div class="panel">
+          <h3 data-i18n="stayCardTitle">Three Nights Oceanfront</h3>
+          <div class="price">$1,086.75 <small data-i18n="stayPriceNote">USD, taxes included</small></div>
+          <p class="small" data-i18n="stayTotalNote">Total stay amount for all 3 nights.</p>
+          <dl class="stat-grid">
+            <div><dt data-i18n="stayCheckInLabel">Check-in</dt><dd data-i18n="stayCheckInVal">Wed Dec 30, 4:00 pm</dd></div>
+            <div><dt data-i18n="stayCheckOutLabel">Check-out</dt><dd data-i18n="stayCheckOutVal">Sat Jan 2, 11:00 am</dd></div>
+            <div><dt data-i18n="stayLayoutLabel">Layout</dt><dd data-i18n="stayLayoutVal">2 bedrooms, 2 baths</dd></div>
+            <div><dt data-i18n="stayCapLabel">Group Plan</dt><dd data-i18n="stayCapVal">6 adults + Victoria (17, not overnight)</dd></div>
+          </dl>
+          <p><strong data-i18n="staySleepStrong">Sleeping arrangements:</strong> <span data-i18n="staySleepText">1 king bed, 2 twin beds, and 1 sleeper sofa for the 6 adults. Victoria (17) does not sleep in the apartment, so the 6 overnight-guest limit is fine.</span></p>
+          <p><strong data-i18n="stayEnjoyStrong">Resort amenities:</strong> <span data-i18n="stayEnjoyText">Private balcony, full kitchen, direct beach boardwalk, heated pool &amp; hot tub. Pool towels are free in the condo.</span></p>
+          <p><strong data-i18n="stayBringStrong">Bring extras:</strong> <span data-i18n="stayBringText">Only a 24-hour starter supply of paper goods, soap and bags is provided. Bring toiletries, coffee/filters, beach towels, and extra toilet paper, paper towels, soap and bags.</span></p>
+          <p><strong data-i18n="stayParkStrong">Check-in &amp; parking:</strong> <span data-i18n="stayParkText">Front-desk check-in on Dec 30 at 4:00 PM (no door codes); checkout Jan 2 at 11:00 AM. Parking is first-come, max 2 vehicles, $20/vehicle/day + tax.</span></p>
+          <p class="small">1401 East Beach Drive, Galveston, TX 77550 &bull; <span data-i18n="stayResortPhone">Resort:</span> <a href="tel:+14097656161">(409) 765-6161</a></p>
+          <div class="links">
+            <a href="https://www.airbnb.com/rooms/49288297?check_in=2026-12-30&amp;check_out=2027-01-02&amp;adults=6" target="_blank" rel="noopener noreferrer" data-i18n="linkAirbnb">View on Airbnb</a>
+            <a href="https://www.galvestonian.com/" target="_blank" rel="noopener noreferrer" data-i18n="linkResort">Resort Website</a>
+            <a href="https://www.vrbo.com/2687887" target="_blank" rel="noopener noreferrer" data-i18n="linkVrbo">View on Vrbo</a>
+            <a href="https://galvestontxbeachrental.com/property/f58d1713-1659-402f-8555-e87d470a1c59" target="_blank" rel="noopener noreferrer" data-i18n="linkRyson">Ryson Direct Listing</a>
+          </div>
+        </div>
+
+        <!-- Multi-Photo Stay Gallery -->
+        <div class="stay-gallery">
+          <figure>
+            <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80" alt="Oceanfront balcony and beach view" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/900x500/176b70/fdfefe?text=Oceanfront+Balcony+View';">
+            <figcaption data-i18n="stayPhoto1">Oceanfront balcony &amp; Gulf views</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=700&q=80" alt="Condo living room" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/700x450/176b70/fdfefe?text=Condo+Living+Room';">
+            <figcaption data-i18n="stayPhoto2">Condo living room</figcaption>
+          </figure>
+          <figure>
+            <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=700&q=80" alt="Resort pool and common area" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/700x450/176b70/fdfefe?text=Resort+Pool+%26+Hot+Tub';">
+            <figcaption data-i18n="stayPhoto3">Resort pool &amp; common area</figcaption>
+          </figure>
+          <figure style="grid-column: 1 / -1;">
+            <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80" alt="East Beach sunset" loading="lazy" onerror="this.onerror=null;this.src='https://placehold.co/900x450/176b70/fdfefe?text=East+Beach+Sunset';">
+            <figcaption data-i18n="stayPhoto4">East Beach sunset steps from The Galvestonian</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galveston Places & Photo Gallery Section -->
+    <section id="gallery" aria-labelledby="gallery-title">
+      <h2 id="gallery-title" data-i18n="galleryTitle">Galveston Places &amp; Photo Gallery</h2>
+      <p class="lead" data-i18n="galleryLead">Preview all 10 stops on our trip. Click "Google Maps Photos" on any card to browse live Google Maps user photos, or "Show on Map" to jump to the interactive map.</p>
+      <div class="places-gallery-grid" id="places-gallery"></div>
+    </section>
+
+    <!-- 4-Day Itinerary Section -->
+    <section id="itinerary" aria-labelledby="itinerary-title">
+      <h2 id="itinerary-title" data-i18n="itineraryTitle">Four Days at Our Own Pace</h2>
+      <p class="lead" data-i18n="itineraryLead">Proposed times in Galveston local time. Outings start from The Galvestonian; New Year’s Eve dinner is reserved; other tours may still require individual reservations.</p>
+      <div class="section-tools">
+        <button type="button" class="action secondary" id="expand-days" data-i18n="btnExpandAll">Expand All Days</button>
+        <button type="button" class="action secondary" id="collapse-days" data-i18n="btnCollapseAll">Collapse All Days</button>
+      </div>
+      <div class="day-list" id="itinerary-container"></div>
+    </section>
+
+    <!-- Editable Budget Calculator -->
+    <section id="budget" aria-labelledby="budget-title">
+      <h2 id="budget-title" data-i18n="budgetTitle">Interactive Family Budget</h2>
+      <p class="lead" data-i18n="budgetLead">All amounts are in USD for the full group of 6 adults. Lodging is fixed at $1,086.75; edit any line item or toggle optional activities below.</p>
+      <div class="presets" role="group" aria-label="Budget presets">
+        <button type="button" data-preset="economy" aria-pressed="false" data-i18n="presetEconomy">Relaxed / Economical</button>
+        <button type="button" data-preset="recommended" aria-pressed="true" data-i18n="presetRecommended">Recommended</button>
+        <button type="button" data-preset="full" aria-pressed="false" data-i18n="presetFull">Full Experience</button>
+      </div>
+      <p id="scenario-description" class="small"></p>
+
+      <div class="budget-grid">
+        <div class="panel">
+          <div class="cost-row">
+            <div class="fixed-label">
+              <span data-i18n="bLodging">Lodging (Galvestonian 1002)</span>
+              <small data-i18n="bLodgingSub">3 nights, taxes included. Fixed base cost.</small>
+            </div>
+            <output id="lodging">$1,086.75</output>
+          </div>
+          <div class="cost-row">
+            <label for="moody">
+              <span data-i18n="bMoody">Moody Gardens (ICE LAND &amp; Lights)</span>
+              <small data-i18n="bMoodySub">Estimated for 6 adults ($55/person reference).</small>
+            </label>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="moody" min="0" max="50000" step="1" value="330" inputmode="decimal"></div>
+          </div>
+          <div class="cost-row">
+            <label for="dinner">
+              <span data-i18n="bDinner">Hearsay on the Strand NYE Dinner</span>
+              <small data-i18n="bDinnerSub">Reserved for 7 (Dec 31, 10:00 PM): 7 × $75, paid at the restaurant.</small>
+            </label>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="dinner" min="0" max="50000" step="1" value="525" inputmode="decimal"></div>
+          </div>
+          <div class="cost-row">
+            <label for="meals">
+              <span data-i18n="bMeals">Other Meals &amp; Groceries</span>
+              <small data-i18n="bMealsSub">Fisherman's Wharf, breakfasts, snacks, and condo groceries.</small>
+            </label>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="meals" min="0" max="50000" step="1" value="600" inputmode="decimal"></div>
+          </div>
+          <div class="cost-row">
+            <label for="dolphins">
+              <span data-i18n="bDolphins">Baywatch Dolphin Tour</span>
+              <small data-i18n="bDolphinsSub">Estimated harbor tour for 6 adults.</small>
+            </label>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="dolphins" min="0" max="50000" step="1" value="90" inputmode="decimal"></div>
+          </div>
+          <div class="extra">
+            <div>
+              <label for="include-pier"><input type="checkbox" id="include-pier"><span data-i18n="bPier">Add Pleasure Pier</span></label>
+              <small data-i18n="bPierSub">Optional passes for 6 adults (~$35 each).</small>
+            </div>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="pier" min="0" max="50000" step="1" value="210" inputmode="decimal"></div>
+          </div>
+          <div class="extra">
+            <div>
+              <label for="include-museum"><input type="checkbox" id="include-museum"><span data-i18n="bMuseum">Add Railroad Museum</span></label>
+              <small data-i18n="bMuseumSub">6 adult tickets ($14 each) + $5 parking.</small>
+            </div>
+            <div class="money-input"><span aria-hidden="true">$</span><input type="number" id="museum" min="0" max="50000" step="1" value="89" inputmode="decimal"></div>
+          </div>
+        </div>
+
+        <aside class="panel totals" aria-label="Budget totals">
+          <span data-i18n="bTotalGroup">Estimated Group Total</span>
+          <output id="total" class="total" aria-live="polite">$2,631.75</output>
+          <dl>
+            <div><dt data-i18n="bPerAdult">Per Adult (÷ 6)</dt><dd><output id="per-person">$438.63</output></dd></div>
+            <div><dt data-i18n="bLodgingShort">Lodging</dt><dd>$1,086.75</dd></div>
+            <div><dt data-i18n="bOtherShort">Activities &amp; Food</dt><dd><output id="other-total">$1,545.00</output></dd></div>
+          </dl>
+          <hr>
+          <p class="small" data-i18n="bTotalsNote">Changes save automatically in your browser. Per-adult split is rounded to the nearest cent.</p>
+        </aside>
+      </div>
+
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Budget comparison table">
+        <table>
+          <caption data-i18n="tableCaption">Preset Comparison (6 Adults)</caption>
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="thCategory">Category</th>
+              <th scope="col" data-i18n="presetEconomy">Relaxed / Economical</th>
+              <th scope="col" data-i18n="presetRecommended">Recommended</th>
+              <th scope="col" data-i18n="presetFull">Full Experience</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row" data-i18n="bLodgingShort">Lodging</th><td>$1,086.75</td><td>$1,086.75</td><td>$1,086.75</td></tr>
+            <tr><th scope="row" data-i18n="bMoody">Moody Gardens (ICE LAND &amp; Lights)</th><td>$150</td><td>$330</td><td>$330</td></tr>
+            <tr><th scope="row" data-i18n="bDinner">Hearsay on the Strand NYE Dinner</th><td>$525</td><td>$525</td><td>$525</td></tr>
+            <tr><th scope="row" data-i18n="bMeals">Other Meals &amp; Groceries</th><td>$450</td><td>$600</td><td>$700</td></tr>
+            <tr><th scope="row" data-i18n="bDolphins">Baywatch Dolphin Tour</th><td>$0</td><td>$90</td><td>$90</td></tr>
+            <tr><th scope="row" data-i18n="thOptional">Pleasure Pier + Railroad Museum</th><td>$0</td><td>$0</td><td>$299</td></tr>
+            <tr><th scope="row" data-i18n="thTotal">Total</th><td><strong>$2,211.75</strong></td><td><strong>$2,631.75</strong></td><td><strong>$3,030.75</strong></td></tr>
+            <tr><th scope="row" data-i18n="bPerAdult">Per Adult (÷ 6)</th><td>$368.63</td><td>$438.63</td><td>$505.13</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- Interactive Maps & Places Switcher -->
+    <section id="maps" aria-labelledby="maps-title">
+      <h2 id="maps-title" data-i18n="mapsTitle">Interactive Map &amp; Places</h2>
+      <p class="lead" data-i18n="mapsLead">Select any of the 10 Galveston spots below to preview its photo, rating, and live Google Map, or open directions from The Galvestonian.</p>
+      <div class="map-grid">
+        <ul class="places" id="map-places-list" aria-label="Trip locations"></ul>
+        <div class="map-view-card">
+          <div class="map-photo-preview">
+            <img id="map-photo" src="" alt="" loading="lazy">
+            <div>
+              <h3 id="map-name">The Galvestonian</h3>
+              <p id="map-rating-addr" class="small"></p>
+              <p id="map-desc"></p>
+              <div class="actions" style="margin-top: 8px;">
+                <a id="map-gmaps-link" class="button sm" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnGmapsPhotos">Google Maps Photos</a>
+                <a id="map-directions" class="button secondary sm" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnDirections">Get Directions</a>
+              </div>
+            </div>
+          </div>
+          <iframe id="place-map" title="Galveston Map" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="" allowfullscreen></iframe>
+        </div>
+      </div>
+
+      <div class="routes" id="routes">
+        <h3 data-i18n="routesTitle">Driving Routes by Day</h3>
+        <p class="lead" data-i18n="routesLead">Pick a day to see its full route, or tap a leg to see just that drive.</p>
+        <div class="presets" id="route-days"></div>
+        <div class="map-grid">
+          <ol class="route-legs" id="route-legs"></ol>
+          <div class="map-view-card">
+            <div class="route-actions">
+              <h4 id="route-name" aria-live="polite"></h4>
+              <a id="route-link" class="button sm" href="#" target="_blank" rel="noopener noreferrer" data-i18n="btnOpenRoute">Open Route in Google Maps</a>
+            </div>
+            <iframe id="route-map" title="Google Maps route" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="" allowfullscreen></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pre-Trip Checklist & Family Notes -->
+    <section id="checklist" aria-labelledby="check-title">
+      <h2 id="check-title" data-i18n="checkTitle">Pre-Trip Checklist &amp; Family Notes</h2>
+      <p class="lead" data-i18n="checkLead">Track what's done before we hit the road from Austin to Conroe and down to Galveston. Everything saves locally in your browser.</p>
+      <div class="check-head">
+        <p id="check-progress" role="status"></p>
+        <button class="action secondary sm" type="button" id="reset-checklist" data-i18n="btnResetChecklist">Reset Checklist</button>
+      </div>
+      <div class="checklist" id="checklist-container"></div>
+
+      <label class="notes-label" for="family-notes" data-i18n="notesLabel">Family Notes</label>
+      <textarea id="family-notes" maxlength="10000"></textarea>
+      <p class="save-state" id="save-status" role="status"></p>
+
+      <div class="footer-tools">
+        <button type="button" class="action" id="print-guide" data-i18n="btnPrint">Print / Save PDF</button>
+        <button type="button" class="action secondary" id="reset-all" data-i18n="btnResetAll">Reset Budget &amp; Notes</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p><strong>de Austin pa Conroe, y de ahi pa Galveston...</strong> &bull; <span data-i18n="footerDates">Dec 30, 2026 – Jan 2, 2027 • 6 Adults + Victoria (17)</span></p>
+      <p data-i18n="footerNote">Verify holiday hours, ticket prices, and dinner reservations directly with each venue before departure. All edits are stored locally in your browser.</p>
+    </div>
+  </footer>
+
+  <script>
+    (() => {
+      'use strict';
+
+      const STORAGE_KEY = 'austin-conroe-galveston-2027-v2';
+      const LODGING_FIXED = 1086.75;
+      const ADULTS = 6;
+
+      // =========================================================================
+      // 10 Galveston Places Data (Bilingual + Photos + Exact Addresses & Ratings)
+      // =========================================================================
+      const PLACES = [
+        {
+          id: 'galvestonian',
+          name: { en: 'The Galvestonian', es: 'The Galvestonian' },
+          address: '1401 E Beach Dr, Galveston, TX 77550',
+          rating: '4.6 ★',
+          short: { en: 'Oceanfront condo base (Unit 1002)', es: 'Base frente al mar (Unidad 1002)' },
+          desc: {
+            en: 'Beachfront condo base (Unit 1002) with panoramic Gulf views, direct East Beach boardwalk, pool & hot tub.',
+            es: 'Base frente a la playa (Unidad 1002) con vistas al Golfo, acceso directo a East Beach, piscina y jacuzzi.'
+          },
+          photo: 'https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=900&q=80',
+          fallback: 'The+Galvestonian+1002'
+        },
+        {
+          id: 'moody',
+          name: { en: 'Moody Gardens', es: 'Moody Gardens' },
+          address: '1 Hope Blvd, Galveston, TX 77554',
+          rating: '4.5 ★',
+          short: { en: 'Pyramids, ICE LAND & Holiday Lights', es: 'Pirámides, ICE LAND y Luces' },
+          desc: {
+            en: 'Iconic glass pyramids hosting ICE LAND ice sculptures and the Festival of Lights trail on Dec 30.',
+            es: 'Icónicas pirámides de cristal con esculturas de hielo ICE LAND y el recorrido Festival of Lights el 30 dic.'
+          },
+          photo: 'https://upload.wikimedia.org/wikipedia/commons/3/38/MoodyGardens.jpg',
+          fallback: 'Moody+Gardens+Galveston'
+        },
+        {
+          id: 'hearsay',
+          name: { en: 'Hearsay on the Strand', es: 'Hearsay on the Strand' },
+          address: '2410 Strand St, Galveston, TX 77550',
+          rating: 'NYE ★',
+          short: { en: 'Reserved NYE dinner for 7, 10:00 PM', es: 'Cena de Año Nuevo reservada para 7, 10:00 PM' },
+          desc: {
+            en: 'Reserved Dec 31 at 10:00 PM for 7 (OpenTable confirmation 147774, $525 total paid at the restaurant). Four-course prix fixe with saxophonist Emmanuel Fuentes 6:00–10:00 PM.',
+            es: 'Reservado el 31 dic a las 10:00 PM para 7 (confirmación OpenTable 147774, $525 total a pagar en el restaurante). Menú prix fixe de 4 tiempos con el saxofonista Emmanuel Fuentes 6:00–10:00 PM.'
+          },
+          photo: 'https://images.unsplash.com/photo-1514933651103-005eec06c04b?auto=format&fit=crop&w=900&q=80',
+          fallback: 'Hearsay+on+the+Strand'
+        },
+        {
+          id: 'lucine',
+          name: { en: 'Hotel Lucine', es: 'Hotel Lucine' },
+          address: '1002 Seawall Blvd, Galveston, TX 77550',
+          rating: 'NYE ★',
+          short: { en: 'Free all-ages midnight countdown', es: 'Cuenta regresiva gratis, todas las edades' },
+          desc: {
+            en: 'Free all-ages New Year’s Eve celebration with the midnight countdown in the courtyard. Bring the 12 grapes. Parking is free on Seawall Blvd after 6:00 PM; no reservation needed.',
+            es: 'Celebración de Año Nuevo gratis y para todas las edades, con la cuenta regresiva de medianoche en el patio. Llevar las 12 uvas. Estacionamiento gratis en Seawall Blvd después de las 6:00 PM; no hace falta reservar.'
+          },
+          photo: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=80',
+          fallback: 'Hotel+Lucine+Galveston'
+        },
+        {
+          id: 'wharf',
+          name: { en: "Fisherman's Wharf", es: "Fisherman's Wharf" },
+          address: '2200 Harborside Dr, Galveston, TX 77550',
+          rating: '4.5 ★',
+          short: { en: 'Waterfront seafood lunch (Day 1)', es: 'Almuerzo de mariscos (Día 1)' },
+          desc: {
+            en: 'Classic harbor-front seafood spot right by Pier 21—our arrival lunch stop before checking in.',
+            es: 'Clásico restaurante de mariscos junto al puerto en Pier 21, ideal para el almuerzo de llegada.'
+          },
+          photo: 'https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=900&q=80',
+          fallback: "Fisherman's+Wharf+Galveston"
+        },
+        {
+          id: 'strand',
+          name: { en: 'The Strand Historic District', es: 'Distrito Histórico The Strand' },
+          address: '2300 Strand St, Galveston, TX 77550',
+          rating: '4.6 ★',
+          short: { en: 'Victorian streets, shops & cafés', es: 'Arquitectura victoriana y cafés' },
+          desc: {
+            en: 'Charming 19th-century Victorian iron-front buildings lined with local boutiques, candy shops, and cafés.',
+            es: 'Calles victorianas del siglo XIX llenas de tiendas locales, dulcerías tradicionales y cafés.'
+          },
+          photo: 'https://images.unsplash.com/photo-1513635269975-59663e0ac1ad?auto=format&fit=crop&w=900&q=80',
+          fallback: 'The+Strand+Historic+District'
+        },
+        {
+          id: 'ferry',
+          name: { en: 'Galveston-Port Bolivar Ferry', es: 'Ferry Galveston-Port Bolivar' },
+          address: '1000 Ferry Rd, Galveston, TX 77550',
+          rating: '4.3 ★',
+          short: { en: 'Free TxDOT bay crossing', es: 'Cruce gratuito por la bahía' },
+          desc: {
+            en: 'Free TxDOT ferry crossing between Galveston Island and Bolivar Peninsula with seagulls, ships, and dolphin sightings.',
+            es: 'Cruce gratuito de TxDOT entre Galveston y Bolivar con vistas a la bahía, barcos y delfines.'
+          },
+          photo: 'https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80',
+          fallback: 'Galveston+Port+Bolivar+Ferry'
+        },
+        {
+          id: 'baywatch',
+          name: { en: 'Baywatch Dolphin Tours', es: 'Baywatch Dolphin Tours' },
+          address: '2100 Harborside Dr, Galveston, TX 77550',
+          rating: '4.9 ★',
+          short: { en: 'Harbor dolphin-watching boat', es: 'Tour de delfines en Pier 21' },
+          desc: {
+            en: 'Top-rated 45-minute harbor boat tour departing from Pier 21 to spot bottlenose dolphins up close.',
+            es: 'Recorrido en bote de 45 minutos desde Pier 21 para ver delfines nariz de botella de cerca.'
+          },
+          photo: 'https://images.unsplash.com/photo-1570481662006-a3a1374699e8?auto=format&fit=crop&w=900&q=80',
+          fallback: 'Baywatch+Dolphin+Tours'
+        },
+        {
+          id: 'pier',
+          name: { en: 'Galveston Island Historic Pleasure Pier', es: 'Galveston Island Historic Pleasure Pier' },
+          address: '2501 Seawall Blvd, Galveston, TX 77550',
+          rating: '4.4 ★',
+          short: { en: 'Ferris wheel & boardwalk rides', es: 'Rueda de la fortuna y muelle' },
+          desc: {
+            en: 'Iconic over-the-water amusement pier on Seawall Blvd with Ferris wheel, rides, and oceanfront boardwalk.',
+            es: 'Icónico muelle sobre el mar en Seawall Blvd con rueda de la fortuna, juegos y paseo marítimo.'
+          },
+          photo: 'https://images.unsplash.com/photo-1513889961551-628c1e5e2ee9?auto=format&fit=crop&w=900&q=80',
+          fallback: 'Galveston+Pleasure+Pier'
+        },
+        {
+          id: 'railroad',
+          name: { en: 'Galveston Railroad Museum', es: 'Museo del Ferrocarril de Galveston' },
+          address: '2602 Santa Fe Pl, Galveston, TX 77550',
+          rating: '4.6 ★',
+          short: { en: 'Historic trains & Santa Fe depot', es: 'Trenes históricos y estación' },
+          desc: {
+            en: 'Restored 1932 Art Deco Santa Fe depot showcasing vintage locomotives, railcars, and coastal rail history.',
+            es: 'Estación Art Déco de 1932 con locomotoras clásicas, vagones restaurados e historia ferroviaria.'
+          },
+          photo: 'https://images.unsplash.com/photo-1474487548417-781cb71495f3?auto=format&fit=crop&w=900&q=80',
+          fallback: 'Galveston+Railroad+Museum'
+        }
+      ];
+
+      // =========================================================================
+      // Full Bilingual Translations (EN Default / ES)
+      // =========================================================================
+      const I18N = {
+        en: {
+          skip: 'Skip to content',
+          navStay: 'Stay',
+          navGallery: 'Galveston Photos',
+          navItinerary: 'Itinerary',
+          navBudget: 'Budget',
+          navMaps: 'Maps',
+          navChecklist: 'Checklist',
+          heroEyebrow: 'New Year 2027 • Family Road Trip',
+          heroLead: 'Four coastal days in Galveston, six adults plus Victoria (17), and one oceanfront home base: Galvestonian 1002.',
+          heroBtnItinerary: 'View Itinerary',
+          heroBtnGallery: 'Explore Galveston Photos',
+          heroBtnBudget: 'Adjust Budget',
+          heroCaption: 'Gulf Coast beachfront setting for our New Year 2027 family getaway at The Galvestonian.',
+          factDatesLabel: 'Dates',
+          factDatesVal: 'Dec 30, 2026 – Jan 2, 2027',
+          factGroupLabel: 'Group',
+          factGroupVal: '6 adults + Victoria (17) / 3 nights',
+          factCheckLabel: 'Check-in / Check-out',
+          factCheckVal: '4:00 pm / 11:00 am',
+          factCostLabel: 'Total Lodging',
+          factCostVal: '$1,086.75 taxes included',
+          pendingTitle: 'Reservation confirmed: Galvestonian 1002, 1401 East Beach Drive, Galveston.',
+          pendingBody: 'Check-in Dec 30 at 4:00 PM, checkout Jan 2 at 11:00 AM. Front-desk check-in, no door codes. Parking is first-come, max 2 vehicles, $20/vehicle/day + tax. Group: 6 adults + Victoria (17); Victoria does not sleep in the apartment, so the 6 overnight-guest limit is fine. Bring extras: only a 24-hour starter supply of paper goods, soap and bags is provided — bring toiletries, coffee/filters and beach towels. Pool towels are free in the condo.',
+          pendingLink: 'Ryson Direct Listing',
+          stayTitle: 'Our Base: Galvestonian 1002',
+          stayLead: 'Beachfront Getaway managed by Ryson Vacation Rentals. Direct East Beach access, full kitchen, oceanfront balcony, and resort pool & hot tub.',
+          stayCardTitle: 'Three Nights Oceanfront',
+          stayPriceNote: 'USD, taxes included',
+          stayTotalNote: 'Total stay amount for all 3 nights.',
+          stayCheckInLabel: 'Check-in',
+          stayCheckInVal: 'Wed Dec 30, 4:00 pm',
+          stayCheckOutLabel: 'Check-out',
+          stayCheckOutVal: 'Sat Jan 2, 11:00 am',
+          stayLayoutLabel: 'Layout',
+          stayLayoutVal: '2 bedrooms, 2 baths',
+          stayCapLabel: 'Group Plan',
+          stayCapVal: '6 adults + Victoria (17, not overnight)',
+          staySleepStrong: 'Sleeping arrangements:',
+          staySleepText: '1 king bed, 2 twin beds, and 1 sleeper sofa for the 6 adults. Victoria (17) does not sleep in the apartment, so the 6 overnight-guest limit is fine.',
+          stayEnjoyStrong: 'Resort amenities:',
+          stayEnjoyText: 'Private balcony, full kitchen, direct beach boardwalk, heated pool & hot tub. Pool towels are free in the condo.',
+          stayBringStrong: 'Bring extras:',
+          stayBringText: 'Only a 24-hour starter supply of paper goods, soap and bags is provided. Bring toiletries, coffee/filters, beach towels, and extra toilet paper, paper towels, soap and bags.',
+          stayParkStrong: 'Check-in & parking:',
+          stayParkText: 'Front-desk check-in on Dec 30 at 4:00 PM (no door codes); checkout Jan 2 at 11:00 AM. Parking is first-come, max 2 vehicles, $20/vehicle/day + tax.',
+          stayResortPhone: 'Resort:',
+          linkAirbnb: 'View on Airbnb',
+          linkResort: 'Resort Website',
+          linkVrbo: 'View on Vrbo',
+          linkRyson: 'Ryson Direct Listing',
+          stayPhoto1: 'Oceanfront balcony & Gulf views',
+          stayPhoto2: 'Condo living room',
+          stayPhoto3: 'Resort pool & common area',
+          stayPhoto4: 'East Beach sunset steps from The Galvestonian',
+          galleryTitle: 'Galveston Places & Photo Gallery',
+          galleryLead: 'Preview all 10 stops on our trip. Click "Google Maps Photos" on any card to browse live Google Maps user photos, or "Show on Map" to jump to the interactive map.',
+          routesTitle: 'Driving Routes by Day',
+          routesLead: 'Pick a day to see its full route, or tap a leg to see just that drive. The grocery stop is not included because no store has been chosen.',
+          routeFullDay: 'Full day route',
+          routeDayTitle: 'Drives for the day',
+          routeStops: n => `${n} drives`,
+          routeOptional: 'optional',
+          btnOpenRoute: 'Open Route in Google Maps',
+          btnGmapsPhotos: 'Google Maps Photos',
+          btnShowOnMap: 'Show on Map',
+          btnDirections: 'Directions',
+          btnDirectionsFrom: 'Directions from Galvestonian',
+          itineraryTitle: 'Four Days at Our Own Pace',
+          itineraryLead: 'Proposed times in Galveston local time. Outings start from The Galvestonian; New Year’s Eve dinner is reserved, other tours may still require individual reservations.',
+          btnExpandAll: 'Expand All Days',
+          btnCollapseAll: 'Collapse All Days',
+          budgetTitle: 'Interactive Family Budget',
+          budgetLead: 'All amounts are in USD for the full group of 6 adults. Lodging is fixed at $1,086.75; edit any line item or toggle optional activities below.',
+          presetEconomy: 'Relaxed / Economical',
+          presetRecommended: 'Recommended',
+          presetFull: 'Full Experience',
+          bLodging: 'Lodging (Galvestonian 1002)',
+          bLodgingSub: '3 nights, taxes included. Fixed base cost.',
+          bMoody: 'Moody Gardens (ICE LAND & Lights)',
+          bMoodySub: 'Estimated for 6 adults ($55/person reference).',
+          bDinner: 'Hearsay on the Strand NYE Dinner',
+          bDinnerSub: 'Reserved for 7 (Dec 31, 10:00 PM): 7 × $75, paid at the restaurant.',
+          bMeals: 'Other Meals & Groceries',
+          bMealsSub: "Fisherman's Wharf, breakfasts, snacks, and condo groceries.",
+          bDolphins: 'Baywatch Dolphin Tour',
+          bDolphinsSub: 'Estimated harbor tour for 6 adults.',
+          bPier: 'Add Pleasure Pier',
+          bPierSub: 'Optional passes for 6 adults (~$35 each).',
+          bMuseum: 'Add Railroad Museum',
+          bMuseumSub: '6 adult tickets ($14 each) + $5 parking.',
+          bTotalGroup: 'Estimated Group Total',
+          bPerAdult: 'Per Adult (÷ 6)',
+          bLodgingShort: 'Lodging',
+          bOtherShort: 'Activities & Food',
+          bTotalsNote: 'Changes save automatically in your browser. Per-adult split is rounded to the nearest cent.',
+          tableCaption: 'Preset Comparison (6 Adults)',
+          thCategory: 'Category',
+          thOptional: 'Pleasure Pier + Railroad Museum',
+          thTotal: 'Total',
+          mapsTitle: 'Interactive Map & Places',
+          mapsLead: 'Select any of the 10 Galveston spots below to preview its photo, rating, and live Google Map, or open directions from The Galvestonian.',
+          checkTitle: 'Pre-Trip Checklist & Family Notes',
+          checkLead: 'Track what is done before we hit the road from Austin to Conroe and down to Galveston. Everything saves locally in your browser.',
+          btnResetChecklist: 'Reset Checklist',
+          notesLabel: 'Family Notes',
+          notesPlaceholder: 'Grocery assignments, bed assignments, carpool notes, and reminders...',
+          btnPrint: 'Print / Save PDF',
+          btnResetAll: 'Reset Budget & Notes',
+          footerDates: 'Dec 30, 2026 – Jan 2, 2027 • 6 Adults + Victoria (17)',
+          footerNote: 'Verify holiday hours, ticket prices, and dinner reservations directly with each venue before departure. All edits are stored locally in your browser.',
+          savedMsg: 'All changes saved automatically in this browser.',
+          presetDesc: {
+            economy: 'Relaxed / Economical: Reserved Hearsay NYE dinner and lights only; no dolphin tour, Pleasure Pier, or museum.',
+            recommended: 'Recommended: Moody Gardens ICE LAND & Lights, reserved Hearsay on the Strand NYE dinner, and Baywatch Dolphin Tour.',
+            full: 'Full Experience: Everything in Recommended plus Pleasure Pier passes and Galveston Railroad Museum.',
+            custom: 'Custom: Reflects your edited numbers and selected optional activities.'
+          },
+          progressText: (done, total) => `${done} of ${total} tasks completed`
+        },
+        es: {
+          skip: 'Saltar al contenido',
+          navStay: 'Hospedaje',
+          navGallery: 'Fotos de Galveston',
+          navItinerary: 'Itinerario',
+          navBudget: 'Presupuesto',
+          navMaps: 'Mapas',
+          navChecklist: 'Pendientes',
+          heroEyebrow: 'Año Nuevo 2027 • Viaje en Familia',
+          heroLead: 'Cuatro días en la costa de Galveston, seis adultos más Victoria (17) y una base frente al mar: Galvestonian 1002.',
+          heroBtnItinerary: 'Ver Itinerario',
+          heroBtnGallery: 'Ver Fotos de Galveston',
+          heroBtnBudget: 'Ajustar Presupuesto',
+          heroCaption: 'Ambiente frente al Golfo de México para nuestra escapada familiar de Año Nuevo 2027 en The Galvestonian.',
+          factDatesLabel: 'Fechas',
+          factDatesVal: '30 dic 2026 – 2 ene 2027',
+          factGroupLabel: 'Grupo',
+          factGroupVal: '6 adultos + Victoria (17) / 3 noches',
+          factCheckLabel: 'Entrada / Salida',
+          factCheckVal: '4:00 pm / 11:00 am',
+          factCostLabel: 'Hospedaje Total',
+          factCostVal: '$1,086.75 con impuestos',
+          pendingTitle: 'Reserva confirmada: Galvestonian 1002, 1401 East Beach Drive, Galveston.',
+          pendingBody: 'Check-in 30 dic a las 4:00 PM, checkout 2 ene a las 11:00 AM. Check-in en el front desk, sin códigos de puerta. Estacionamiento por orden de llegada, máx. 2 vehículos, $20/vehículo/día + impuesto. Grupo: 6 adultos + Victoria (17); Victoria no duerme en el apartamento, así que el límite de 6 huéspedes nocturnos no es problema. Llevar extras: solo hay suministro de 24 horas de papel, jabón y bolsas; llevar toiletries, café/filtros y toallas de playa. Las toallas de piscina son gratis en el condo.',
+          pendingLink: 'Anuncio Directo Ryson',
+          stayTitle: 'Nuestra Base: Galvestonian 1002',
+          stayLead: 'Beachfront Getaway administrado por Ryson Vacation Rentals. Acceso directo a East Beach, cocina completa, balcón frente al mar, piscina y jacuzzi.',
+          stayCardTitle: 'Tres Noches Frente al Mar',
+          stayPriceNote: 'USD, impuestos incluidos',
+          stayTotalNote: 'Importe total por las 3 noches de estancia.',
+          stayCheckInLabel: 'Check-in',
+          stayCheckInVal: 'Mié 30 dic, 4:00 pm',
+          stayCheckOutLabel: 'Check-out',
+          stayCheckOutVal: 'Sáb 2 ene, 11:00 am',
+          stayLayoutLabel: 'Distribución',
+          stayLayoutVal: '2 recámaras, 2 baños',
+          stayCapLabel: 'Capacidad del plan',
+          stayCapVal: '6 adultos + Victoria (17, no duerme ahí)',
+          staySleepStrong: 'Para dormir:',
+          staySleepText: '1 cama king, 2 camas individuales y 1 sofá cama para los 6 adultos. Victoria (17) no duerme en el apartamento, así que el límite de 6 huéspedes nocturnos no es problema.',
+          stayEnjoyStrong: 'Instalaciones:',
+          stayEnjoyText: 'Balcón privado, cocina completa, pasarela directa a la playa, piscina climatizada y jacuzzi. Las toallas de piscina son gratis en el condo.',
+          stayBringStrong: 'Llevar extras:',
+          stayBringText: 'Solo hay suministro de 24 horas de papel, jabón y bolsas. Llevar toiletries, café/filtros, toallas de playa y papel higiénico, papel toalla, jabón y bolsas extra.',
+          stayParkStrong: 'Check-in y estacionamiento:',
+          stayParkText: 'Check-in en el front desk el 30 dic a las 4:00 PM (sin códigos de puerta); checkout 2 ene a las 11:00 AM. Estacionamiento por orden de llegada, máx. 2 vehículos, $20/vehículo/día + impuesto.',
+          stayResortPhone: 'Resort:',
+          linkAirbnb: 'Ver en Airbnb',
+          linkResort: 'Sitio del Resort',
+          linkVrbo: 'Ver en Vrbo',
+          linkRyson: 'Anuncio Directo Ryson',
+          stayPhoto1: 'Balcón frente al mar y vista al Golfo',
+          stayPhoto2: 'Sala del condominio',
+          stayPhoto3: 'Piscina y áreas comunes del resort',
+          stayPhoto4: 'Atardecer en East Beach a pasos del Galvestonian',
+          galleryTitle: 'Lugares y Galería de Fotos de Galveston',
+          galleryLead: 'Explora las 10 paradas de nuestro viaje. Haz clic en "Fotos en Google Maps" en cualquier tarjeta para ver fotos reales de usuarios, o en "Ver en Mapa".',
+          routesTitle: 'Rutas en Auto por Día',
+          routesLead: 'Elige un día para ver su ruta completa, o toca un tramo para ver solo ese desplazamiento. La parada del supermercado no está incluida porque aún no se eligió la tienda.',
+          routeFullDay: 'Ruta completa del día',
+          routeDayTitle: 'Desplazamientos del día',
+          routeStops: n => `${n} desplazamientos`,
+          routeOptional: 'opcional',
+          btnOpenRoute: 'Abrir Ruta en Google Maps',
+          btnGmapsPhotos: 'Fotos en Google Maps',
+          btnShowOnMap: 'Ver en Mapa',
+          btnDirections: 'Cómo llegar',
+          btnDirectionsFrom: 'Ruta desde el Galvestonian',
+          itineraryTitle: 'Cuatro Días a Nuestro Ritmo',
+          itineraryLead: 'Horarios propuestos en hora local de Galveston. Las salidas parten de The Galvestonian; la cena de Año Nuevo ya está reservada y otros tours pueden requerir reserva.',
+          btnExpandAll: 'Abrir Todos los Días',
+          btnCollapseAll: 'Cerrar Todos los Días',
+          budgetTitle: 'Presupuesto Familiar Editable',
+          budgetLead: 'Todos los importes están en dólares (USD) para el grupo de 6 adultos. El hospedaje es fijo ($1,086.75); edita cualquier monto o activa actividades opcionales.',
+          presetEconomy: 'Económico / Relajado',
+          presetRecommended: 'Recomendado',
+          presetFull: 'Experiencia Completa',
+          bLodging: 'Hospedaje (Galvestonian 1002)',
+          bLodgingSub: '3 noches, impuestos incluidos. Costo base fijo.',
+          bMoody: 'Moody Gardens (ICE LAND y Luces)',
+          bMoodySub: 'Estimado para 6 adultos ($55/persona referencia).',
+          bDinner: 'Cena de Año Nuevo en Hearsay on the Strand',
+          bDinnerSub: 'Reservada para 7 (31 dic, 10:00 PM): 7 × $75, a pagar en el restaurante.',
+          bMeals: 'Otras Comidas y Supermercado',
+          bMealsSub: "Fisherman's Wharf, desayunos, botanas y súper del condominio.",
+          bDolphins: 'Tour de Delfines Baywatch',
+          bDolphinsSub: 'Estimado del paseo en bote para 6 adultos.',
+          bPier: 'Añadir Pleasure Pier',
+          bPierSub: 'Pases opcionales para 6 adultos (~$35 c/u).',
+          bMuseum: 'Añadir Museo del Ferrocarril',
+          bMuseumSub: '6 boletos de adulto ($14 c/u) + $5 estacionamiento.',
+          bTotalGroup: 'Total Estimado del Grupo',
+          bPerAdult: 'Por Adulto (÷ 6)',
+          bLodgingShort: 'Hospedaje',
+          bOtherShort: 'Actividades y Comidas',
+          bTotalsNote: 'Los cambios se guardan automáticamente en tu navegador. El reparto por adulto se redondea al centavo.',
+          tableCaption: 'Comparación de Escenarios (6 Adultos)',
+          thCategory: 'Categoría',
+          thOptional: 'Pleasure Pier + Museo del Ferrocarril',
+          thTotal: 'Total',
+          mapsTitle: 'Mapa Interactivo y Lugares',
+          mapsLead: 'Selecciona cualquiera de los 10 lugares de Galveston para ver su foto, calificación y mapa en vivo, o abrir la ruta desde The Galvestonian.',
+          checkTitle: 'Lista de Pendientes y Notas de la Familia',
+          checkLead: 'Marca lo que ya resolvieron antes de salir de Austin pa Conroe y de ahí pa Galveston. Todo se guarda en este navegador.',
+          btnResetChecklist: 'Desmarcar Todos',
+          notesLabel: 'Notas de la Familia',
+          notesPlaceholder: 'Quién lleva las compras, reparto de camas, autos y recordatorios...',
+          btnPrint: 'Imprimir / Guardar PDF',
+          btnResetAll: 'Reiniciar Presupuesto y Notas',
+          footerDates: '30 dic 2026 – 2 ene 2027 • 6 Adultos + Victoria (17)',
+          footerNote: 'Confirma horarios festivos, precios y reservaciones directamente con cada lugar antes de viajar. Todos los cambios se guardan en tu navegador.',
+          savedMsg: 'Todos los cambios se guardan automáticamente en este navegador.',
+          presetDesc: {
+            economy: 'Económico: Cena reservada en Hearsay y solo luces; sin tour de delfines, Pleasure Pier ni museo.',
+            recommended: 'Recomendado: Moody Gardens ICE LAND y Luces, cena reservada en Hearsay on the Strand y Tour de Delfines.',
+            full: 'Experiencia Completa: Todo lo recomendado más pases de Pleasure Pier y Museo del Ferrocarril.',
+            custom: 'Personalizado: Refleja tus propios importes y las actividades opcionales elegidas.'
+          },
+          progressText: (done, total) => `${done} de ${total} pendientes completados`
+        }
+      };
+
+      // =========================================================================
+      // 4-Day Bilingual Itinerary Data
+      // =========================================================================
+      const DAYS = [
+        {
+          id: 'day-1',
+          date: { en: 'Wednesday, December 30, 2026', es: 'Miércoles 30 de diciembre de 2026' },
+          title: { en: 'Arrival, Beach & Holiday Lights', es: 'Llegada, Playa y Luces Navideñas' },
+          items: [
+            { t: '9:30 am', h: { en: 'Depart Conroe', es: 'Salida de Conroe' }, p: { en: 'Expected arrival in Galveston around 11:30 am. Adjust for traffic and stops.', es: 'Llegada prevista a Galveston alrededor de las 11:30 am. Ajustar por tráfico y paradas.' } },
+            { t: '12:00 pm', h: { en: "Lunch at Fisherman's Wharf", es: "Almuerzo en Fisherman's Wharf" }, p: { en: 'Waterfront seafood right by Pier 21 before heading to The Strand.', es: 'Mariscos frente al puerto en Pier 21 antes de caminar por The Strand.' } },
+            { t: '1:30 pm', h: { en: 'Stroll The Strand Historic District', es: 'Paseo por The Strand' }, p: { en: 'Relaxed walk through Victorian storefronts, shops, and coffee spots.', es: 'Recorrido tranquilo por el centro histórico, tiendas y cafés.' } },
+            { t: '2:30 pm', h: { en: 'Grocery Run', es: 'Compra de Supermercado' }, p: { en: 'Stock up on breakfasts, snacks, drinks, the 12 grapes for New Year’s Eve, and extras the condo only stocks for 24 hours: toilet paper, paper towels, soap, bags, toiletries, and coffee/filters. Bring beach towels too; pool towels are free in the condo.', es: 'Comprar desayunos, botanas, bebidas, las 12 uvas para Año Nuevo y los extras que el condo solo trae para 24 horas: papel higiénico, papel toalla, jabón, bolsas, toiletries y café/filtros. Llevar también toallas de playa; las de piscina son gratis en el condo.' } },
+            { t: '4:00 pm', h: { en: 'Check-in at Galvestonian 1002', es: 'Check-in en Galvestonian 1002' }, p: { en: 'Front-desk check-in (no door codes). Parking is first-come, max 2 vehicles, $20/vehicle/day + tax. Unpack and enjoy the first oceanfront sunset.', es: 'Check-in en el front desk (sin códigos de puerta). Estacionamiento por orden de llegada, máx. 2 vehículos, $20/vehículo/día + impuesto. Instalarse y disfrutar la primera vista al mar.' } },
+            { t: '6:00 pm', h: { en: 'Moody Gardens: ICE LAND & Holiday Lights', es: 'Moody Gardens: ICE LAND y Holiday Lights' }, p: { en: 'Evening Pass from ~$55/person. Bring closed-toe shoes, gloves, and warm coats for ICE LAND.', es: 'Pase de tarde desde ~$55/persona. Llevar zapatos cerrados, guantes y abrigo para ICE LAND.' } },
+            { t: '9:00 pm', h: { en: 'Casual Dinner at the Condo', es: 'Cena Sencilla en el Condominio' }, p: { en: 'Wind down and rest up for New Year’s Eve.', es: 'Descansar y prepararse para el día de Año Nuevo.' } }
+          ],
+          note: { en: 'Holiday Evening Pass is valid after 4:00 pm; lights open at 5:30 pm. Confirm ticket pricing online before going.', es: 'El pase de tarde es válido después de las 4:00 pm; las luces abren a las 5:30 pm. Confirmar precios en línea.' },
+          links: [
+            { label: { en: "Fisherman's Wharf", es: "Fisherman's Wharf" }, url: 'https://www.fishermanswharfgalveston.com/' },
+            { label: { en: 'Moody Gardens Tickets', es: 'Entradas Moody Gardens' }, url: 'https://www.moodygardens.com/holiday-season' }
+          ]
+        },
+        {
+          id: 'day-2',
+          date: { en: 'Thursday, December 31, 2026', es: 'Jueves 31 de diciembre de 2026' },
+          title: { en: 'Resort Day, Fireworks & New Year’s Eve on The Strand', es: 'Día de Resort, Fuegos y Año Nuevo en The Strand' },
+          items: [
+            { t: '8:30 am', h: { en: 'Oceanview Breakfast', es: 'Desayuno con Vista al Mar' }, p: { en: 'Cooked together in the condo kitchen.', es: 'Preparado en familia en la cocina del condominio.' } },
+            { t: '9:30 am', h: { en: 'East Beach Walk & Pool / Hot Tub', es: 'Caminata por la Playa, Piscina y Jacuzzi' }, p: { en: 'Relaxed morning enjoying the resort facilities.', es: 'Mañana tranquila disfrutando la playa y las instalaciones del resort.' } },
+            { t: '2:00 pm', h: { en: 'Galveston-Port Bolivar Ferry', es: 'Excursión en el Ferry Galveston-Bolivar' }, p: { en: 'Flexible outing—free bay crossing with great views. Skip if lines are long.', es: 'Plan flexible y gratuito por la bahía. Si hay mucha fila, regresar al resort.' } },
+            { t: '6:30 pm', h: { en: 'Moody Gardens Fireworks', es: 'Fuegos Artificiales en Moody Gardens' }, p: { en: 'Fireworks at 6:30 PM. There are no public midnight fireworks in Galveston, so this is the fireworks show of the night.', es: 'Fuegos artificiales a las 6:30 PM. No hay fuegos artificiales públicos a medianoche en Galveston, así que este es el espectáculo de la noche.' } },
+            { t: '10:00 pm', h: { en: 'NYE Dinner at Hearsay on the Strand (Reserved)', es: 'Cena de Año Nuevo en Hearsay on the Strand (Reservada)' }, p: { en: '2410 Strand St — table for 7, OpenTable confirmation 147774, $525 total (7 × $75) paid at the restaurant; $25/person no-show/late-cancel fee under 24 hours. Four-course prix fixe: appetizers; soup or salad; petite filet mignon, red snapper, airline chicken or cauliflower escovitch; dessert. Saxophonist Emmanuel Fuentes plays 6:00–10:00 PM. Watching every 30 minutes for a 9:00/9:30 PM opening — will alert before moving the reservation. Zully prefers street/restaurant over a hotel dinner and waiting for midnight outside.', es: '2410 Strand St — mesa para 7, confirmación OpenTable 147774, $525 total (7 × $75) a pagar en el restaurante; cargo de $25/persona por no-show o cancelación tardía con menos de 24 horas. Menú prix fixe de 4 tiempos: aperitivos; sopa o ensalada; petite filet mignon, red snapper, pollo airline o coliflor escovitch; postre. Saxofonista Emmanuel Fuentes 6:00–10:00 PM. Vigilancia activa cada 30 minutos por si se abre mesa a las 9:00 o 9:30 PM; se avisa antes de moverla. Zully prefiere calle/restaurante, no cena de hotel, y esperar las 12 afuera.' } },
+            { t: '11:30 pm', h: { en: 'Walk The Strand, then Hotel Lucine Countdown', es: 'Caminar The Strand y Cuenta Regresiva en Hotel Lucine' }, p: { en: 'After dinner, stroll The Strand and head to Hotel Lucine (1002 Seawall Blvd): free all-ages celebration with the countdown in the courtyard. Bring the 12 grapes. Parking is free on Seawall Blvd after 6:00 PM; no reservation needed.', es: 'Después de cenar, caminar The Strand y manejar al Hotel Lucine (1002 Seawall Blvd): celebración gratis, todas las edades, cuenta regresiva en el patio. Llevar las 12 uvas. Estacionamiento gratis en Seawall Blvd después de las 6:00 PM; no hace falta reservar.' } },
+            { t: '12:00 am', h: { en: '12 Grapes — Welcome 2027!', es: '12 Uvas — ¡Bienvenido 2027!' }, p: { en: 'Ring in 2027 outside in the Hotel Lucine courtyard with the 12 grapes.', es: 'Recibir el 2027 afuera, en el patio del Hotel Lucine, con las 12 uvas.' } }
+          ],
+          note: { en: 'Dinner is reserved at Hearsay on the Strand (10:00 PM, 7 people, $525 at the restaurant). Fireworks are at 6:30 PM at Moody Gardens — no public midnight fireworks in Galveston. Midnight is outdoors: The Strand walk + Hotel Lucine courtyard countdown, all ages, free Seawall Blvd parking after 6:00 PM.', es: 'La cena está reservada en Hearsay on the Strand (10:00 PM, 7 personas, $525 en el restaurante). Los fuegos son a las 6:30 PM en Moody Gardens; no hay fuegos públicos a medianoche en Galveston. La medianoche es afuera: paseo por The Strand + cuenta regresiva en el patio del Hotel Lucine, todas las edades, estacionamiento gratis en Seawall Blvd después de las 6:00 PM.' },
+          links: [
+            { label: { en: 'Hearsay on the Strand (Map)', es: 'Hearsay on the Strand (Mapa)' }, url: 'https://www.google.com/maps/search/?api=1&query=Hearsay+on+the+Strand+2410+Strand+St+Galveston+TX' },
+            { label: { en: 'Hotel Lucine (Map)', es: 'Hotel Lucine (Mapa)' }, url: 'https://www.google.com/maps/search/?api=1&query=Hotel+Lucine+1002+Seawall+Blvd+Galveston+TX' },
+            { label: { en: 'Moody Gardens NYE Info', es: 'Programa Año Nuevo Moody Gardens' }, url: 'https://www.moodygardens.com/holiday-season/newyears' }
+          ]
+        },
+        {
+          id: 'day-3',
+          date: { en: 'Friday, January 1, 2027', es: 'Viernes 1 de enero de 2027' },
+          title: { en: 'Dolphins & Relaxed New Year’s Day', es: 'Delfines y Tarde Relajada' },
+          items: [
+            { t: '9:30 am', h: { en: 'Slow New Year’s Breakfast', es: 'Desayuno sin Prisa' }, p: { en: 'Start 2027 rested with coffee on the balcony.', es: 'Empezar el año descansados con café en el balcón.' } },
+            { t: '11:00 am', h: { en: 'Check-in for Baywatch Dolphin Tours', es: 'Registro para Tour de Delfines Baywatch' }, p: { en: 'Arrive at Pier 21 at least 30 minutes before the 11:30 am boat departure.', es: 'Llegar a Pier 21 30 minutos antes de la salida de las 11:30 am.' } },
+            { t: '12:30 pm', h: { en: 'Lunch near The Strand', es: 'Almuerzo cerca de The Strand' }, p: { en: 'Casual harbor or downtown lunch after the boat tour.', es: 'Almuerzo casual cerca del puerto o centro histórico.' } },
+            { t: '2:00 pm', h: { en: 'Pleasure Pier (Optional)', es: 'Pleasure Pier (Opcional)' }, p: { en: 'Toggle in the budget calculator if the group wants rides and the Ferris wheel.', es: 'Activar en el presupuesto si el grupo decide subir a los juegos y la rueda.' } },
+            { t: '5:00 pm', h: { en: 'Sunset, Condo Dinner & Game Night', es: 'Atardecer, Cena Familiar y Juegos' }, p: { en: 'Golden hour beach photos followed by dinner and movies/games at the condo.', es: 'Fotos al atardecer en la playa, cena familiar y noche de películas y juegos.' } }
+          ],
+          note: { en: 'Confirm Jan 1 operating hours and weather policy with Baywatch Dolphin Tours in advance.', es: 'Confirmar operación del 1 de enero y política por clima con Baywatch Dolphin Tours.' },
+          links: [
+            { label: { en: 'Baywatch Dolphin Tours', es: 'Baywatch Dolphin Tours' }, url: 'https://www.baywatchdolphintours.com/' },
+            { label: { en: 'Pleasure Pier Info', es: 'Pleasure Pier: Horarios y Boletos' }, url: 'https://www.pleasurepier.com/visitor-info' }
+          ]
+        },
+        {
+          id: 'day-4',
+          date: { en: 'Saturday, January 2, 2027', es: 'Sábado 2 de enero de 2027' },
+          title: { en: 'Final Morning & Drive Home', es: 'Última Mañana y Regreso' },
+          items: [
+            { t: '7:30 am', h: { en: 'Final Oceanfront Coffee & Breakfast', es: 'Último Café y Desayuno Frente al Mar' }, p: { en: 'Enjoy the last morning breeze and finish remaining groceries.', es: 'Disfrutar la última mañana en el balcón y terminar los alimentos.' } },
+            { t: '11:00 am', h: { en: 'Check-out from Galvestonian 1002', es: 'Check-out de Galvestonian 1002' }, p: { en: 'Follow Ryson check-out instructions for keys and trash.', es: 'Seguir las instrucciones de salida de Ryson para llaves y basura.' } },
+            { t: '11:30 am', h: { en: 'Galveston Railroad Museum (Optional)', es: 'Museo del Ferrocarril (Opcional)' }, p: { en: 'Adult tickets ~$14 + $5 parking. Great quick stop before lunch.', es: 'Entrada adultos ~$14 + $5 estacionamiento. Excelente parada antes de comer.' } },
+            { t: '1:00 pm', h: { en: 'Farewell Lunch & Drive Back', es: 'Almuerzo de Despedida y Regreso' }, p: { en: 'Head back to Conroe (and on to Austin) around 2:30 pm.', es: 'Salida hacia Conroe (y luego Austin) alrededor de las 2:30 pm.' } }
+          ],
+          note: { en: 'Confirm Jan 2 opening hours for the Railroad Museum before heading over.', es: 'Confirmar horario del 2 de enero para el Museo del Ferrocarril antes de ir.' },
+          links: [
+            { label: { en: 'Galveston Railroad Museum', es: 'Museo del Ferrocarril de Galveston' }, url: 'https://galvestonrrmuseum.org/about-us/plan-your-visit/' }
+          ]
+        }
+      ];
+
+      // =========================================================================
+      // Driving Routes per Day (ordered stops; ids match PLACES or CITIES)
+      // t = scheduled time at that stop
+      // =========================================================================
+      const CITIES = {
+        conroe: { name: { en: 'Conroe', es: 'Conroe' }, query: 'Conroe, TX' },
+        austin: { name: { en: 'Austin', es: 'Austin' }, query: 'Austin, TX' }
+      };
+
+      const ROUTES = {
+        'day-1': [
+          { id: 'conroe' },
+          { id: 'wharf', t: '12:00 pm' },
+          { id: 'strand', t: '1:30 pm' },
+          { id: 'galvestonian', t: '4:00 pm' },
+          { id: 'moody', t: '6:00 pm' },
+          { id: 'galvestonian', t: '9:00 pm' }
+        ],
+        'day-2': [
+          { id: 'galvestonian' },
+          { id: 'ferry', t: '2:00 pm' },
+          { id: 'galvestonian' },
+          { id: 'moody', t: '6:30 pm' },
+          { id: 'hearsay', t: '10:00 pm' },
+          { id: 'lucine', t: '12:00 am' },
+          { id: 'galvestonian' }
+        ],
+        'day-3': [
+          { id: 'galvestonian' },
+          { id: 'baywatch', t: '11:00 am' },
+          { id: 'strand', t: '12:30 pm' },
+          { id: 'pier', t: '2:00 pm', optional: true },
+          { id: 'galvestonian', t: '5:00 pm' }
+        ],
+        'day-4': [
+          { id: 'galvestonian' },
+          { id: 'railroad', t: '11:30 am', optional: true },
+          { id: 'conroe' },
+          { id: 'austin' }
+        ]
+      };
+
+      // =========================================================================
+      // Pre-Trip Checklist Items (8 Actionable Bilingual Tasks)
+      // =========================================================================
+      const TASKS = [
+        { id: 'ryson', t: { en: 'Galvestonian 1002 reservation — CONFIRMED', es: 'Reserva Galvestonian 1002 — CONFIRMADA' }, d: { en: 'Confirmed: 1401 East Beach Drive. Check-in Dec 30, 4:00 PM at the front desk (no door codes); checkout Jan 2, 11:00 AM. Total lodging $1,086.75.', es: 'Confirmada: 1401 East Beach Drive. Check-in 30 dic, 4:00 PM en el front desk (sin códigos de puerta); checkout 2 ene, 11:00 AM. Hospedaje total $1,086.75.' } },
+        { id: 'nye-dinner', t: { en: 'Hearsay on the Strand NYE dinner — CONFIRMED', es: 'Cena de Año Nuevo en Hearsay on the Strand — CONFIRMADA' }, d: { en: 'Dec 31, 10:00 PM, table for 7, OpenTable confirmation 147774, $525 paid at the restaurant. Watching every 30 min for a 9:00/9:30 PM opening; will alert before moving it. Midnight: The Strand walk + Hotel Lucine countdown.', es: '31 dic, 10:00 PM, mesa para 7, confirmación OpenTable 147774, $525 a pagar en el restaurante. Vigilancia cada 30 min por mesa 9:00/9:30 PM; se avisa antes de moverla. Medianoche: paseo por The Strand + cuenta regresiva en Hotel Lucine.' } },
+        { id: 'moody', t: { en: 'Buy Moody Gardens tickets', es: 'Comprar entradas de Moody Gardens' }, d: { en: 'Select Dec 30 Evening Pass for ICE LAND and Festival of Lights.', es: 'Elegir pase del 30 dic para ICE LAND y Festival of Lights.' } },
+        { id: 'dolphins', t: { en: 'Confirm Baywatch Dolphin Tours', es: 'Confirmar tour de delfines Baywatch' }, d: { en: 'Verify Jan 1 schedule, pricing for 6 adults, and weather policy.', es: 'Verificar horario del 1 de enero, tarifa para 6 y política por clima.' } },
+        { id: 'beds', t: { en: 'Agree on bed assignments', es: 'Acordar reparto de camas' }, d: { en: '1 king bed, 2 twin beds, and 1 sleeper sofa for the 6 adults. Victoria (17) does not sleep in the apartment (6 overnight-guest limit).', es: '1 cama king, 2 individuales y 1 sofá cama para los 6 adultos. Victoria (17) no duerme en el apartamento (límite de 6 huéspedes nocturnos).' } },
+        { id: 'winterpack', t: { en: 'Pack winter coats & gloves for ICE LAND', es: 'Empacar abrigos y guantes para ICE LAND' }, d: { en: 'Closed-toe shoes, warm jackets, plus swimsuits for the heated pool/hot tub.', es: 'Zapatos cerrados, chamarras, guantes y traje de baño para piscina/jacuzzi.' } },
+        { id: 'grapes', t: { en: 'Groceries, 12 grapes & condo extras', es: 'Súper, 12 uvas y extras para el condo' }, d: { en: 'Assign who brings snacks, drinks and breakfast items, the 12 grapes for midnight at Hotel Lucine, and extras beyond the 24-hour starter supply: toilet paper, paper towels, soap, bags, toiletries, coffee/filters and beach towels (pool towels are free in the condo).', es: 'Repartir desayunos, bebidas y botanas, las 12 uvas para la medianoche en Hotel Lucine y los extras más allá del suministro de 24 horas: papel higiénico, papel toalla, jabón, bolsas, toiletries, café/filtros y toallas de playa (las de piscina son gratis en el condo).' } },
+        { id: 'access', t: { en: 'Front-desk check-in & parking', es: 'Check-in en front desk y estacionamiento' }, d: { en: 'Check-in Dec 30, 4:00 PM at the front desk — no door codes. Parking first-come, max 2 vehicles, $20/vehicle/day + tax. Checkout Jan 2, 11:00 AM.', es: 'Check-in 30 dic, 4:00 PM en el front desk, sin códigos de puerta. Estacionamiento por orden de llegada, máx. 2 vehículos, $20/vehículo/día + impuesto. Checkout 2 ene, 11:00 AM.' } }
+      ];
+
+      const PRESETS = {
+        economy: { moody: 150, dinner: 525, meals: 450, dolphins: 0, pier: 210, museum: 89, includePier: false, includeMuseum: false },
+        recommended: { moody: 330, dinner: 525, meals: 600, dolphins: 90, pier: 210, museum: 89, includePier: false, includeMuseum: false },
+        full: { moody: 330, dinner: 525, meals: 700, dolphins: 90, pier: 210, museum: 89, includePier: true, includeMuseum: true }
+      };
+
+      // =========================================================================
+      // State & Persistence
+      // =========================================================================
+      let state = {
+        lang: 'en', // English by default
+        preset: 'recommended',
+        budget: { ...PRESETS.recommended },
+        tasks: { ryson: true, 'nye-dinner': true },
+        notes: '',
+        selectedPlace: 0
+      };
+
+      function loadState() {
+        try {
+          const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || 'null');
+          if (saved && typeof saved === 'object') {
+            if (saved.lang === 'en' || saved.lang === 'es') state.lang = saved.lang;
+            if (saved.preset) state.preset = saved.preset;
+            if (saved.budget) state.budget = { ...state.budget, ...saved.budget };
+            if (saved.tasks) state.tasks = { ryson: true, 'nye-dinner': true, ...saved.tasks };
+            if (state.tasks.ryson === undefined) state.tasks.ryson = true;
+            if (state.tasks['nye-dinner'] === undefined) state.tasks['nye-dinner'] = true;
+            if (state.budget.dinner === 700 || state.budget.dinner === 220) state.budget.dinner = 525;
+            if (typeof saved.notes === 'string') state.notes = saved.notes;
+            if (typeof saved.selectedPlace === 'number' && PLACES[saved.selectedPlace]) {
+              state.selectedPlace = saved.selectedPlace;
+            }
+          }
+        } catch (e) { /* Ignore storage errors */ }
+      }
+
+      function saveState() {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+          document.getElementById('save-status').textContent = I18N[state.lang].savedMsg;
+        } catch (e) { /* Ignore storage errors */ }
+      }
+
+      const fmt = n => new Intl.NumberFormat('en-US', { style: 'currency', currency: 'USD' }).format(n);
+      const mapsSearchUrl = place => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place.name.en + ' ' + place.address)}`;
+
+      // =========================================================================
+      // Route Helpers
+      // =========================================================================
+      const stopName = (stop, lang) => (CITIES[stop.id] || PLACES.find(p => p.id === stop.id)).name[lang];
+      const stopQuery = stop => {
+        if (CITIES[stop.id]) return CITIES[stop.id].query;
+        const p = PLACES.find(place => place.id === stop.id);
+        return `${p.name.en}, ${p.address}`;
+      };
+      const routeLegs = dayId => ROUTES[dayId].slice(1).map((to, i) => [ROUTES[dayId][i], to]);
+
+      function routeUrl(stops) {
+        const q = stops.map(s => encodeURIComponent(stopQuery(s)));
+        const via = q.slice(1, -1).join('%7C');
+        return `https://www.google.com/maps/dir/?api=1&origin=${q[0]}&destination=${q[q.length - 1]}` +
+          (via ? `&waypoints=${via}` : '') + '&travelmode=driving';
+      }
+
+      function routeEmbedUrl(stops) {
+        const q = stops.map(s => encodeURIComponent(stopQuery(s)));
+        return `https://www.google.com/maps?saddr=${q[0]}&daddr=${q.slice(1).join('+to:')}&dirflg=d&output=embed`;
+      }
+
+      function legMeta(to, t) {
+        return [to.t, to.optional && t.routeOptional].filter(Boolean).join(' • ');
+      }
+
+      // =========================================================================
+      // Render Functions
+      // =========================================================================
+      function renderGallery() {
+        const lang = state.lang;
+        const t = I18N[lang];
+        const container = document.getElementById('places-gallery');
+        container.innerHTML = PLACES.map((p, idx) => `
+          <article class="place-card">
+            <div class="place-card-media">
+              <img
+                src="${p.photo}"
+                alt="${p.name[lang]}"
+                loading="lazy"
+                onerror="this.onerror=null;this.src='https://placehold.co/800x500/176b70/fdfefe?text=${p.fallback}';"
+              >
+              <span class="rating-badge">${p.rating}</span>
+            </div>
+            <div class="place-card-body">
+              <h3>${p.name[lang]}</h3>
+              <p class="place-card-addr">${p.address}</p>
+              <p class="place-card-desc">${p.desc[lang]}</p>
+              <div class="place-card-actions">
+                <a class="button sm" href="${mapsSearchUrl(p)}" target="_blank" rel="noopener noreferrer">${t.btnGmapsPhotos}</a>
+                <button type="button" class="action secondary sm" data-jump-map="${idx}">${t.btnShowOnMap}</button>
+              </div>
+            </div>
+          </article>
+        `).join('');
+
+        container.querySelectorAll('[data-jump-map]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            selectPlace(Number(btn.dataset.jumpMap));
+            document.getElementById('maps').scrollIntoView({ behavior: 'smooth' });
+          });
+        });
+      }
+
+      function renderItinerary() {
+        const lang = state.lang;
+        const openStates = [...document.querySelectorAll('details.day')].map(d => d.open);
+        const container = document.getElementById('itinerary-container');
+        container.innerHTML = DAYS.map((day, idx) => `
+          <details class="day" id="${day.id}" ${openStates.length ? (openStates[idx] ? 'open' : '') : 'open'}>
+            <summary>
+              <span>
+                <time>${day.date[lang]}</time>
+                <strong>${day.title[lang]}</strong>
+              </span>
+              <span class="toggle" aria-hidden="true">+</span>
+            </summary>
+            <div class="day-body">
+              <ol class="timeline">
+                ${day.items.map(item => `
+                  <li>
+                    <time>${item.t}</time>
+                    <div>
+                      <strong>${item.h[lang]}</strong>
+                      <p>${item.p[lang]}</p>
+                    </div>
+                  </li>
+                `).join('')}
+              </ol>
+              <div class="day-route">
+                <strong>${I18N[lang].routeDayTitle}</strong>
+                <ol>
+                  ${routeLegs(day.id).map(([from, to]) => {
+                    const meta = legMeta(to, I18N[lang]);
+                    return `<li><a href="${routeUrl([from, to])}" target="_blank" rel="noopener noreferrer">${stopName(from, lang)} → ${stopName(to, lang)}</a>${meta ? ` <time>(${meta})</time>` : ''}</li>`;
+                  }).join('')}
+                </ol>
+                <a class="button secondary sm" href="${routeUrl(ROUTES[day.id])}" target="_blank" rel="noopener noreferrer">${I18N[lang].routeFullDay}</a>
+              </div>
+              <p class="note">${day.note[lang]}</p>
+              <div class="links">
+                ${day.links.map(l => `<a href="${l.url}" target="_blank" rel="noopener noreferrer">${l.label[lang]}</a>`).join('')}
+              </div>
+            </div>
+          </details>
+        `).join('');
+      }
+
+      function renderMapList() {
+        const lang = state.lang;
+        const list = document.getElementById('map-places-list');
+        list.innerHTML = PLACES.map((p, idx) => `
+          <li>
+            <button type="button" class="place-button" data-place="${idx}" aria-pressed="${idx === state.selectedPlace}">
+              <strong>${p.name[lang]}</strong>
+              <span>${p.rating} &bull; ${p.short[lang]}</span>
+            </button>
+          </li>
+        `).join('');
+
+        list.querySelectorAll('[data-place]').forEach(btn => {
+          btn.addEventListener('click', () => selectPlace(Number(btn.dataset.place)));
+        });
+      }
+
+      function selectPlace(index) {
+        state.selectedPlace = index;
+        const p = PLACES[index];
+        const lang = state.lang;
+        const t = I18N[lang];
+
+        document.querySelectorAll('[data-place]').forEach(btn => {
+          btn.setAttribute('aria-pressed', String(Number(btn.dataset.place) === index));
+        });
+
+        const img = document.getElementById('map-photo');
+        img.src = p.photo;
+        img.alt = p.name[lang];
+        img.onerror = () => { img.onerror = null; img.src = `https://placehold.co/600x400/176b70/fdfefe?text=${p.fallback}`; };
+
+        document.getElementById('map-name').textContent = p.name[lang];
+        document.getElementById('map-rating-addr').textContent = `${p.rating} • ${p.address}`;
+        document.getElementById('map-desc').textContent = p.desc[lang];
+        document.getElementById('map-gmaps-link').href = mapsSearchUrl(p);
+
+        const dirLink = document.getElementById('map-directions');
+        dirLink.href = `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(p.address)}` +
+          (index > 0 ? `&origin=${encodeURIComponent(PLACES[0].address)}` : '');
+        dirLink.textContent = index > 0 ? t.btnDirectionsFrom : t.btnDirections;
+
+        const iframe = document.getElementById('place-map');
+        const embedSrc = `https://www.google.com/maps?q=${encodeURIComponent(p.name.en + ' ' + p.address)}&output=embed`;
+        if (iframe.getAttribute('src') !== embedSrc) {
+          iframe.src = embedSrc;
+        }
+        saveState();
+      }
+
+      // leg === -1 shows the full day route
+      let routeView = { day: DAYS[0].id, leg: -1 };
+
+      function renderRoutes() {
+        const lang = state.lang;
+        const t = I18N[lang];
+        const legs = routeLegs(routeView.day);
+
+        const days = document.getElementById('route-days');
+        days.innerHTML = DAYS.map(day => `
+          <button type="button" data-route-day="${day.id}" aria-pressed="${day.id === routeView.day}">${day.date[lang].replace(/,? (de )?20\d\d$/, '')}</button>
+        `).join('');
+
+        const list = document.getElementById('route-legs');
+        const row = (leg, title, meta) => `
+          <li>
+            <button type="button" class="place-button" data-route-leg="${leg}" aria-pressed="${leg === routeView.leg}">
+              <strong>${title}</strong>
+              ${meta ? `<span>${meta}</span>` : ''}
+            </button>
+          </li>`;
+        list.innerHTML = row(-1, t.routeFullDay, t.routeStops(legs.length)) +
+          legs.map(([from, to], i) => row(i, `${stopName(from, lang)} → ${stopName(to, lang)}`, legMeta(to, t))).join('');
+
+        const stops = routeView.leg < 0 ? ROUTES[routeView.day] : legs[routeView.leg];
+        document.getElementById('route-name').textContent = stops.map(s => stopName(s, lang)).join(' → ');
+        document.getElementById('route-link').href = routeUrl(stops);
+        const iframe = document.getElementById('route-map');
+        const src = routeEmbedUrl(stops);
+        if (iframe.getAttribute('src') !== src) iframe.src = src;
+      }
+
+      function renderChecklist() {
+        const lang = state.lang;
+        const container = document.getElementById('checklist-container');
+        container.innerHTML = TASKS.map(task => `
+          <label class="check-item" for="task-${task.id}">
+            <input type="checkbox" id="task-${task.id}" data-task="${task.id}" ${state.tasks[task.id] ? 'checked' : ''}>
+            <span>
+              <strong>${task.t[lang]}</strong>
+              <span>${task.d[lang]}</span>
+            </span>
+          </label>
+        `).join('');
+
+        container.querySelectorAll('[data-task]').forEach(cb => {
+          cb.addEventListener('change', () => {
+            state.tasks[cb.dataset.task] = cb.checked;
+            updateChecklistProgress();
+            saveState();
+          });
+        });
+        updateChecklistProgress();
+      }
+
+      function updateChecklistProgress() {
+        const done = TASKS.filter(t => state.tasks[t.id]).length;
+        document.getElementById('check-progress').textContent = I18N[state.lang].progressText(done, TASKS.length);
+      }
+
+      // =========================================================================
+      // Budget Calculator Logic
+      // =========================================================================
+      function syncBudgetInputs() {
+        ['moody', 'dinner', 'meals', 'dolphins', 'pier', 'museum'].forEach(id => {
+          document.getElementById(id).value = state.budget[id];
+        });
+        document.getElementById('include-pier').checked = !!state.budget.includePier;
+        document.getElementById('include-museum').checked = !!state.budget.includeMuseum;
+      }
+
+      function calculateBudget(shouldSave = true) {
+        const val = id => Math.max(0, Number(document.getElementById(id).value) || 0);
+        state.budget.moody = val('moody');
+        state.budget.dinner = val('dinner');
+        state.budget.meals = val('meals');
+        state.budget.dolphins = val('dolphins');
+        state.budget.pier = val('pier');
+        state.budget.museum = val('museum');
+        state.budget.includePier = document.getElementById('include-pier').checked;
+        state.budget.includeMuseum = document.getElementById('include-museum').checked;
+
+        let other = state.budget.moody + state.budget.dinner + state.budget.meals + state.budget.dolphins;
+        if (state.budget.includePier) other += state.budget.pier;
+        if (state.budget.includeMuseum) other += state.budget.museum;
+
+        const total = LODGING_FIXED + other;
+        document.getElementById('total').textContent = fmt(total);
+        document.getElementById('other-total').textContent = fmt(other);
+        document.getElementById('per-person').textContent = fmt(total / ADULTS);
+
+        document.querySelectorAll('[data-preset]').forEach(btn => {
+          btn.setAttribute('aria-pressed', String(btn.dataset.preset === state.preset));
+        });
+        document.getElementById('scenario-description').textContent =
+          I18N[state.lang].presetDesc[state.preset] || I18N[state.lang].presetDesc.custom;
+
+        if (shouldSave) saveState();
+      }
+
+      // =========================================================================
+      // Language Application
+      // =========================================================================
+      function applyLanguage(lang) {
+        state.lang = lang;
+        document.documentElement.lang = lang;
+        document.getElementById('lang-en').setAttribute('aria-pressed', String(lang === 'en'));
+        document.getElementById('lang-es').setAttribute('aria-pressed', String(lang === 'es'));
+
+        const dict = I18N[lang];
+        document.querySelectorAll('[data-i18n]').forEach(el => {
+          const key = el.getAttribute('data-i18n');
+          if (dict[key]) el.textContent = dict[key];
+        });
+
+        document.getElementById('family-notes').placeholder = dict.notesPlaceholder;
+        document.getElementById('save-status').textContent = dict.savedMsg;
+
+        renderGallery();
+        renderItinerary();
+        renderMapList();
+        selectPlace(state.selectedPlace);
+        renderRoutes();
+        renderChecklist();
+        calculateBudget(false);
+        saveState();
+      }
+
+      // =========================================================================
+      // Event Listeners & Init
+      // =========================================================================
+      loadState();
+      syncBudgetInputs();
+      document.getElementById('family-notes').value = state.notes;
+
+      document.getElementById('lang-en').addEventListener('click', () => applyLanguage('en'));
+      document.getElementById('lang-es').addEventListener('click', () => applyLanguage('es'));
+
+      ['moody', 'dinner', 'meals', 'dolphins', 'pier', 'museum'].forEach(id => {
+        document.getElementById(id).addEventListener('input', () => {
+          state.preset = 'custom';
+          calculateBudget(true);
+        });
+      });
+
+      ['include-pier', 'include-museum'].forEach(id => {
+        document.getElementById(id).addEventListener('change', () => {
+          state.preset = 'custom';
+          calculateBudget(true);
+        });
+      });
+
+      document.querySelectorAll('[data-preset]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          state.preset = btn.dataset.preset;
+          state.budget = { ...PRESETS[state.preset] };
+          syncBudgetInputs();
+          calculateBudget(true);
+        });
+      });
+
+      document.getElementById('route-days').addEventListener('click', e => {
+        const btn = e.target.closest('[data-route-day]');
+        if (!btn) return;
+        routeView = { day: btn.dataset.routeDay, leg: -1 };
+        renderRoutes();
+        document.querySelector(`[data-route-day="${routeView.day}"]`).focus();
+      });
+      document.getElementById('route-legs').addEventListener('click', e => {
+        const btn = e.target.closest('[data-route-leg]');
+        if (!btn) return;
+        routeView.leg = Number(btn.dataset.routeLeg);
+        renderRoutes();
+        document.querySelector(`[data-route-leg="${routeView.leg}"]`).focus();
+      });
+
+      document.getElementById('expand-days').addEventListener('click', () => {
+        document.querySelectorAll('details.day').forEach(d => d.open = true);
+      });
+      document.getElementById('collapse-days').addEventListener('click', () => {
+        document.querySelectorAll('details.day').forEach(d => d.open = false);
+      });
+
+      document.getElementById('family-notes').addEventListener('input', e => {
+        state.notes = e.target.value;
+        saveState();
+      });
+
+      document.getElementById('reset-checklist').addEventListener('click', () => {
+        state.tasks = { ryson: true, 'nye-dinner': true };
+        renderChecklist();
+        saveState();
+      });
+
+      document.getElementById('reset-all').addEventListener('click', () => {
+        state.preset = 'recommended';
+        state.budget = { ...PRESETS.recommended };
+        state.notes = '';
+        document.getElementById('family-notes').value = '';
+        syncBudgetInputs();
+        calculateBudget(true);
+      });
+
+      document.getElementById('print-guide').addEventListener('click', () => {
+        document.querySelectorAll('details.day').forEach(d => d.open = true);
+        window.print();
+      });
+
+      applyLanguage(state.lang);
+    })();
+  </script>
+</body>
+</html>
